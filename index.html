@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Ravenloft: The Calling | K.G. Rhodes">
   <meta name="twitter:description" content="Ancient magic awakens. Family secrets refuse to stay buried. Step through the gates of Ravenloft Manor.">
   <meta name="twitter:image" content="https://www.kgrhodesbooks.com/assets/images/ravenloft-manor-hero.jpg">
-  <link rel="stylesheet" href="assets/styles.css?v=20260719-10">
+  <link rel="stylesheet" href="assets/styles.css?v=20261204-press">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
   <style>
     /* Self-contained homepage repair */
@@ -31,7 +31,7 @@
     .home-repair .repair-header{position:sticky;top:0;z-index:1000;background:#030303;border-bottom:1px solid rgba(199,154,69,.55)}
     .home-repair .repair-nav{width:min(1460px,94%);height:72px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px}
     .home-repair .repair-logo{width:145px;height:50px;object-fit:contain}
-    .home-repair .repair-links{display:flex;align-items:center;gap:30px;white-space:nowrap}
+    .home-repair .repair-links{display:flex;align-items:center;gap:18px;white-space:nowrap}
     .home-repair .repair-links a{padding:24px 0 18px;text-transform:uppercase;letter-spacing:.07em;font-size:.9rem;border-bottom:2px solid transparent}
     .home-repair .repair-links a:hover,.home-repair .repair-links a.active{color:#edcb7b;border-color:#c79a45}
     .home-repair .repair-menu{display:none;border:1px solid #c79a45;background:#090909;color:#f2eadc;padding:8px 12px}
@@ -141,10 +141,12 @@ font-size:.95rem;
 color:#9b9488;
 }
 
-    @media(max-width:980px){
+    @media(max-width:1200px){
       .home-repair .repair-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 5%;background:#050505;border-bottom:1px solid rgba(199,154,69,.55)}
-      .home-repair .repair-links.open{display:flex}.home-repair .repair-menu{display:block}
+      .home-repair .repair-links.open{display:flex;max-height:calc(100vh - 72px);overflow-y:auto}.home-repair .repair-menu{display:block}
       .home-repair .repair-links a{padding:12px 0}
+    }
+    @media(max-width:980px){
       .home-repair .repair-wrap{grid-template-columns:1fr;min-height:auto;padding:62px 0 36px}
       .home-repair .repair-side{width:100%}
       .home-repair .repair-side-wrap{width:90%;margin-bottom:36px}
@@ -378,6 +380,7 @@ color:#9b9488;
       <a href="guests.html">Guests at Ravenloft</a>
       <a href="bio.html">The Author</a>
       <a href="events.html">Events</a>
+      <a href="press.html">In the Press</a>
       <a href="contact.html">Contact</a>
       <a href="https://storyoriginapp.com/giveaways/01a02f99-6bcb-75f7-bb76-8cf17a245619" target="_blank" rel="noopener noreferrer">Free Preview</a>
     </nav>
@@ -401,6 +404,15 @@ color:#9b9488;
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <section class="press-announcement" aria-labelledby="press-announcement-title">
+    <div class="container">
+      <p class="eyebrow">From Winter Creek to the World</p>
+      <h2 id="press-announcement-title">Ravenloft Goes International</h2>
+      <p>Discover the latest press featuring Ravenloft: The Rising.</p>
+      <a class="button" href="press.html">Explore the Press</a>
     </div>
   </section>
 
@@ -577,7 +589,7 @@ color:#9b9488;
         <p class="guest-preview-feature">Naz A.</p>
         <p class="guest-preview-intro">Naz A. is an American Kurdish reader whose love of indie books inspired her passion for writing and self-publishing. She lives in Toronto, Canada, with her husband and two children. She is a stay-at-home mom and an avid reader.</p>
         <div class="guest-preview-media" aria-label="Naz A. and her books">
-          <img class="guest-preview-author" src="images/Dinaz%20photo.jpeg" alt="Portrait of Naz A.">
+          <img class="guest-preview-author" src="images/naz-a.jpg" alt="Portrait of Naz A.">
           <img class="guest-preview-book-cover" src="images/20261202_003828000_iOS.jpg" alt="Mary &amp; Bryce cover by Naz A.">
           <img class="guest-preview-book-cover" src="images/Psychological%20Thriller%20Book%20Cover.png" alt="Pieces of Her Truth cover by Mags del Ærlrose and Naz A.">
         </div>
