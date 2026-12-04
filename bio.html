@@ -3,69 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Author | K.G. Rhodes</title>
+  <title>K. G. Rhodes | Independent Paranormal Fantasy &amp; Gothic Horror Author</title>
   <link rel="icon" type="image/png" href="assets/images/ravenloft-emblem.png">
-  <meta name="description" content="Meet K.G. Rhodes, author of the Ravenloft series, and learn about the family, friendships, paranormal interests, and beliefs that inspire her stories.">
+  <meta name="description" content="Meet K. G. Rhodes, independent author of the Ravenloft series and upcoming gothic horror novels. Discover her writing journey, books, inspiration, and passion for supporting independent authors.">
   <link rel="canonical" href="https://kgrhodesbooks.com/bio">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Meet K.G. Rhodes | Author of Ravenloft">
-  <meta property="og:description" content="Meet K.G. Rhodes, author of the Ravenloft series, and discover the inspiration behind her stories.">
+  <meta property="og:title" content="K. G. Rhodes | Independent Paranormal Fantasy &amp; Gothic Horror Author">
+  <meta property="og:description" content="Meet K. G. Rhodes, independent author of the Ravenloft series and upcoming gothic horror novels. Discover her writing journey, books, inspiration, and passion for supporting independent authors.">
   <meta property="og:url" content="https://kgrhodesbooks.com/bio">
-  <meta property="og:image" content="https://kgrhodesbooks.com/assets/images/ravenloft-manor-hero.jpg">
+  <meta property="og:image" content="https://kgrhodesbooks.com/images/kg-rhodes-author-2026.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Meet K.G. Rhodes | Author of Ravenloft">
-  <meta name="twitter:description" content="Meet K.G. Rhodes, author of the Ravenloft series, and discover the inspiration behind her stories.">
-  <meta name="twitter:image" content="https://kgrhodesbooks.com/assets/images/ravenloft-manor-hero.jpg">
+  <meta name="twitter:title" content="K. G. Rhodes | Independent Paranormal Fantasy &amp; Gothic Horror Author">
+  <meta name="twitter:description" content="Meet K. G. Rhodes, independent author of the Ravenloft series and upcoming gothic horror novels. Discover her writing journey, books, inspiration, and passion for supporting independent authors.">
+  <meta name="twitter:image" content="https://kgrhodesbooks.com/images/kg-rhodes-author-2026.png">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css?v=20261204-press">
   <style>
     .author-hero {
-      padding: 92px 0 62px;
-      text-align: center;
+      overflow: hidden;
+      padding: 38px 0;
       background:
-        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.92)),
-        url("assets/images/ravenloft-approved-homepage.png") center 20% / cover no-repeat;
+        radial-gradient(ellipse at 78% 52%, rgba(130,87,198,.14), transparent 37%),
+        radial-gradient(ellipse at 38% 100%, rgba(199,154,69,.12), transparent 48%),
+        linear-gradient(115deg, #050505 0%, #350c18 55%, #080609 100%);
       border-bottom: 1px solid var(--line);
     }
+    .author-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(280px, 1.2fr) minmax(0, 1fr);
+      gap: clamp(20px, 3vw, 38px);
+      align-items: center;
+    }
+    .author-hero-portrait {
+      margin: 0;
+    }
+    .author-hero-portrait img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 320px;
+      margin: 0 auto;
+      border: 1px solid rgba(199,154,69,.65);
+      box-shadow: 0 16px 40px rgba(0,0,0,.55);
+    }
+    .author-hero-copy {
+      text-align: center;
+    }
+    .author-hero .eyebrow {
+      margin: 0 0 16px;
+      color: var(--gold);
+      font-size: .82rem;
+      letter-spacing: .18em;
+    }
     .author-hero h1 {
-      margin: .08em 0 .18em;
+      margin: .08em 0 .28em;
       color: var(--gold-light);
       font-family: "Cinzel", serif;
-      font-size: clamp(2.8rem, 6vw, 4.8rem);
-      line-height: 1;
+      font-size: clamp(2rem, 3.8vw, 3.55rem);
+      line-height: 1.08;
     }
     .author-subtitle {
-      color: var(--cream);
-      font-size: clamp(1.05rem, 2vw, 1.35rem);
-      font-style: italic;
+      color: var(--gold-light);
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
       margin: 0;
+      line-height: 1.45;
+    }
+    .author-hero-books {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(8px, 1.2vw, 16px);
+      align-items: center;
+    }
+    .author-hero-books::before {
+      position: absolute;
+      z-index: 0;
+      inset: -28px -20px;
+      background: radial-gradient(ellipse at center, rgba(130,87,198,.34), rgba(74,38,116,.14) 48%, transparent 76%);
+      content: "";
+      filter: blur(18px);
+    }
+    .author-hero-book {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 153.33px);
+      aspect-ratio: 2 / 3;
+      justify-self: center;
+      overflow: hidden;
+      transform: scale(1.15);
+      box-shadow: 0 0 0 1px rgba(199,154,69,.72), 0 12px 18px rgba(0,0,0,.58);
+    }
+    .author-hero-book--rising {
+      width: min(100%, 148px);
+      aspect-ratio: 447 / 696;
+      transform: scale(1.1);
+    }
+    .author-hero-book img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: contain;
+    }
+    .author-hero-book--rising img {
+      top: -2.73%;
+      left: -3.36%;
+      width: 106.04%;
+      height: auto;
     }
     .author-intro {
       padding: 28px 0 46px;
     }
-    .author-intro-grid {
-      display: grid;
-      grid-template-columns: minmax(320px, 1.08fr) minmax(320px, .92fr);
-      gap: 44px;
-      align-items: start;
-    }
-    .author-photo-frame {
-      border: 1px solid var(--line);
-      padding: 10px;
-      background: #070707;
-      box-shadow: 0 24px 65px rgba(0,0,0,.55);
-    }
-    .author-photo-frame img {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      object-position: center 43%;
+    .author-intro > .container {
+      max-width: 900px;
     }
     .author-welcome {
       padding: 38px;
       border: 1px solid var(--line);
       background: linear-gradient(145deg, rgba(72,11,21,.64), rgba(7,7,7,.98));
       box-shadow: 0 20px 55px rgba(0,0,0,.48);
+      margin: 0 auto;
     }
     .author-welcome h2,
     .author-section h2,
@@ -96,11 +156,86 @@
       background: linear-gradient(155deg, rgba(59,9,17,.58), rgba(6,6,6,.98));
       box-shadow: 0 16px 46px rgba(0,0,0,.38);
     }
+    .author-behind {
+      grid-column: 1 / -1;
+    }
+    .woman-behind-words {
+      grid-column: 1 / -1;
+    }
+    .author-shared {
+      grid-column: 1 / -1;
+    }
+    .author-shared > p {
+      max-width: 920px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .author-shared > p:first-of-type,
+    .author-shared > p:last-of-type {
+      color: var(--gold-light);
+      font-size: 1.12rem;
+      text-align: center;
+    }
+    .author-shared > p:last-of-type {
+      margin-bottom: 0;
+    }
+    .author-shared-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 540px;
+      margin: 26px auto 0;
+    }
+    .author-shared-actions .button {
+      width: 100%;
+      text-align: center;
+    }
+    .woman-behind-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .woman-behind-topic {
+      padding: 22px;
+      border: 1px solid rgba(199,154,69,.22);
+      background: rgba(0,0,0,.24);
+    }
+    .woman-behind-icon {
+      display: block;
+      width: 40px;
+      height: 40px;
+      margin: 0 0 12px;
+      color: var(--gold);
+      fill: none;
+      opacity: .9;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.5;
+    }
+    .woman-behind-topic h3 {
+      margin: .1em 0 .5em;
+      color: var(--gold-light);
+      font-family: "Cinzel", serif;
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      line-height: 1.2;
+    }
+    .woman-behind-topic p:last-child {
+      margin-bottom: 0;
+    }
     .author-section p:last-child { margin-bottom: 0; }
     .author-icon {
       display: block;
-      font-size: 1.65rem;
-      margin-bottom: 8px;
+      width: 40px;
+      height: 40px;
+      margin: 0 auto 12px;
+      color: var(--gold);
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.5;
     }
     .why-i-write {
       grid-column: 1 / -1;
@@ -116,27 +251,19 @@
       margin-right: auto;
       font-size: 1.12rem;
     }
-    .life-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px 20px;
-      padding: 0;
-      margin: 20px 0 0;
-      list-style: none;
-      color: var(--muted);
-    }
-    .life-list li {
-      padding: 11px 13px;
-      border: 1px solid rgba(199,154,69,.22);
-      background: rgba(0,0,0,.28);
+    .why-i-write .why-i-write-final {
+      color: var(--gold-light);
+      font-size: clamp(1.2rem, 2.2vw, 1.4rem);
+      font-style: italic;
     }
     .author-closing {
       padding: 76px 0;
       text-align: center;
       border-top: 1px solid rgba(199,154,69,.25);
       background:
-        linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.92)),
-        url("assets/images/ravenloft-approved-homepage.png") center 28% / cover no-repeat;
+        radial-gradient(ellipse at 78% 52%, rgba(130,87,198,.14), transparent 37%),
+        radial-gradient(ellipse at 38% 100%, rgba(199,154,69,.12), transparent 48%),
+        linear-gradient(115deg, #050505 0%, #350c18 55%, #080609 100%);
     }
     .author-closing-inner {
       max-width: 780px;
@@ -145,33 +272,84 @@
       border: 1px solid var(--line);
       background: rgba(4,4,4,.84);
     }
+    .author-closing-inner::before {
+      display: block;
+      width: 76px;
+      height: 1px;
+      margin: 0 auto 24px;
+      background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+      box-shadow: 0 0 9px rgba(199,154,69,.38);
+      content: "";
+    }
     .author-signature {
       color: var(--gold-light);
-      font-size: 1.2rem;
+      font-family: "Cinzel", serif;
+      font-size: clamp(1.2rem, 2.4vw, 1.55rem);
       font-style: italic;
+      letter-spacing: .04em;
     }
     .author-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
       margin-top: 28px;
     }
     @media (max-width: 900px) {
-      .author-intro-grid,
+      .author-hero-grid {
+        grid-template-columns: minmax(180px, .8fr) minmax(0, 1.2fr);
+        gap: 24px;
+      }
+      .author-hero-portrait {
+        grid-row: 1 / span 2;
+      }
+      .author-hero-books {
+        grid-column: 2;
+        width: min(100%, 400px);
+        justify-self: center;
+      }
+      .author-hero-book {
+        width: min(100%, 136.67px);
+      }
+      .author-hero-book--rising {
+        width: min(100%, 131.6px);
+      }
       .author-card-grid {
         grid-template-columns: 1fr;
       }
+      .woman-behind-grid {
+        grid-template-columns: 1fr;
+      }
       .why-i-write { grid-column: auto; }
-      .author-photo-frame img { aspect-ratio: 4 / 3; }
     }
     @media (max-width: 560px) {
-      .author-hero { padding: 78px 0 52px; }
+      .author-hero { padding: 30px 0; }
+      .author-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+      .author-hero-portrait {
+        grid-row: auto;
+      }
+      .author-hero-portrait img {
+        max-height: 270px;
+      }
+      .author-hero-books {
+        grid-column: auto;
+        width: min(100%, 360px);
+        justify-self: center;
+      }
+      .author-hero-book {
+        width: min(100%, 126.67px);
+      }
+      .author-hero-book--rising {
+        width: min(100%, 121.98px);
+      }
       .author-intro { padding: 48px 0 30px; }
       .author-welcome,
       .author-section,
       .author-closing-inner { padding: 26px; }
-      .life-list { grid-template-columns: 1fr; }
+      .author-shared-actions { grid-template-columns: 1fr; }
+      .author-actions { grid-template-columns: 1fr; }
       .author-actions .button { width: 100%; }
     }
   </style>
@@ -197,74 +375,133 @@
 
   <main>
     <section class="author-hero">
-      <div class="container">
-        <p class="eyebrow">The woman behind Ravenloft</p>
-        <h1>K.G. Rhodes</h1>
-        <p class="author-subtitle">Author of the Ravenloft series</p>
+      <div class="container author-hero-grid">
+        <figure class="author-hero-portrait">
+          <img src="images/kg-rhodes-author-2026.png" alt="K. G. Rhodes, independent author of paranormal fantasy and gothic horror.">
+        </figure>
+        <div class="author-hero-copy">
+          <p class="eyebrow">THE WOMAN BEHIND RAVENLOFT</p>
+          <h1>K. G. RHODES</h1>
+          <p class="author-subtitle">Independent Author of Paranormal Fantasy &amp; Gothic Horror</p>
+        </div>
+        <div class="author-hero-books">
+          <div class="author-hero-book author-hero-book--calling">
+            <img src="images/Ravenloft The Calling book cover 1.png" alt="Ravenloft: The Calling by K. G. Rhodes book cover">
+          </div>
+          <div class="author-hero-book author-hero-book--rising">
+            <img src="images/The_Rising_Cover.jpg" alt="Ravenloft: The Rising by K. G. Rhodes book cover">
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="author-intro">
-      <div class="container author-intro-grid">
-        <figure class="author-photo-frame">
-          <img src="assets/images/kg-rhodes-writing-desk.png" alt="K.G. Rhodes writing at her desk with her black cat nearby">
-        </figure>
+      <div class="container">
         <article class="author-welcome">
-          <p class="eyebrow">Welcome</p>
-          <h2>Welcome to my little corner of the world.</h2>
-          <p>I'm K.G. Rhodes, author of the <em>Ravenloft</em> series, and I'm so glad you're here.</p>
-          <p>When I began writing Ravenloft, I wasn't simply creating a fantasy world. I was creating a place where family, mystery, courage, hope, and the unexplained could exist together.</p>
-          <p>My hope is that long after you've turned the final page, Ravenloft still feels like a place you can return to whenever you need a little mystery, hope, or courage. If readers close one of my books feeling that way, then I've accomplished exactly what I hoped.</p>
-          <blockquote class="signature-quote">“I believe the best fantasy stories remind us that ordinary people are capable of extraordinary courage.”</blockquote>
+          <h2>Welcome to My Little Corner of the World</h2>
+          <p>I'm K. G. Rhodes, an independent author of paranormal fantasy and gothic horror, a storyteller, and someone who has always been fascinated by the mysteries of the unexplained.</p>
+          <p>I've always been drawn to stories that explore what might exist beyond the world we see. Ancient magic, family secrets, haunted places, and the quiet mysteries that make us question what we believe are all things that inspire my imagination.</p>
+          <p>When I began writing <em>Ravenloft</em>, I wasn't simply creating a fantasy world. I was creating a place where family, mystery, courage, hope, and the unexplained could exist together. A place where magic comes with consequences, darkness doesn't always mean evil, and even the strongest souls have something left to learn.</p>
+          <p>My characters aren't perfect. They struggle, make mistakes, experience loss, and discover strengths they never knew they possessed. To me, that is what makes their stories worth telling.</p>
+          <p>Beyond writing my own books, I believe in supporting fellow independent authors. Every author has a story worth sharing, and there is something truly special about a community of writers and readers who encourage one another.</p>
+          <p>Whether you've already stepped through the doors of Ravenloft or are discovering my stories for the first time, I'm glad you're here.</p>
+          <p>Make yourself comfortable, pour yourself something warm, and stay awhile. There is always another story waiting to be told.</p>
         </article>
       </div>
     </section>
 
     <section class="author-sections">
       <div class="container author-card-grid">
-        <article class="author-section">
-          <span class="author-icon" aria-hidden="true">❤️</span>
-          <h2>Family</h2>
-          <p>Family is the heart of everything I write.</p>
-          <p>Not because families are perfect, but because they love, protect, forgive, and fight for one another when life becomes difficult. That belief lives in every page of Ravenloft.</p>
-        </article>
-
-        <article class="author-section">
-          <span class="author-icon" aria-hidden="true">🤝</span>
-          <h2>Friends</h2>
-          <p>Dreams are rarely accomplished alone.</p>
-          <p>I've been blessed with wonderful friends who have encouraged me, celebrated every milestone, and reminded me to keep believing in this journey. Their loyalty and kindness inspire many of the friendships found throughout Ravenloft.</p>
-        </article>
-
-        <article class="author-section">
-          <span class="author-icon" aria-hidden="true">👻</span>
-          <h2>The Unexplained</h2>
-          <p>I've always believed in ghosts and been fascinated by paranormal things, old houses, family legends, and the mysteries that cannot always be explained.</p>
-          <p>I believe the world still holds wonders we do not fully understand. That curiosity inspires many of the questions explored throughout Ravenloft.</p>
-          <p>I don't expect everyone to believe exactly what I do, but I hope my stories leave readers asking one simple question: <strong>What if?</strong></p>
-        </article>
-
-        <article class="author-section">
-          <span class="author-icon" aria-hidden="true">☕</span>
-          <h2>Life Outside Ravenloft</h2>
-          <p>When I'm not writing, you'll usually find me enjoying the people and small comforts that mean the most to me.</p>
-          <ul class="life-list">
-            <li>📚 A notebook full of ideas</li>
-            <li>☕ Coffee close by</li>
-            <li>🐈 A cat keeping me company</li>
-            <li>❤️ Time with family and friends</li>
-            <li>👻 Paranormal stories and mysteries</li>
-            <li>✨ Dreaming about the next chapter</li>
+        <article class="author-section author-behind">
+          <h2>Behind the Pages</h2>
+          <p><strong>Every story begins with a spark of imagination.</strong></p>
+          <p>For me, that spark became Ravenloft, a world filled with ancient magic, complicated relationships, family secrets, and mysteries waiting to be uncovered.</p>
+          <p>Being an independent author has been an incredible journey of creativity, discovery, and personal growth. From developing characters and building worlds to editing manuscripts, publishing books, and connecting with readers, every step has taught me something new.</p>
+          <p>Writing is only one part of my everyday life. Like many independent authors, I balance my creative dreams with work, family, and everyday responsibilities. Sometimes, the best ideas arrive when I least expect them.</p>
+          <p>With the publication of <em>Ravenloft: The Calling</em> and <em>Ravenloft: The Rising</em>, what began as an idea has grown into an expanding universe.</p>
+          <p>My upcoming projects include:</p>
+          <ul>
+            <li><strong>Ravenloft: The Remembering:</strong> The third installment in the Ravenloft series, where buried secrets and forgotten truths begin to surface.</li>
+            <li><strong>The Witch of Ravenloft:</strong> A prequel exploring Maggie Hawthorne's story and the history that shaped the Ravenloft legacy.</li>
+            <li><strong>Hiawatha Cove:</strong> A standalone gothic psychological horror novel set in a coastal village where the past refuses to remain buried.</li>
           </ul>
+          <p>Each story offers a new opportunity to explore the mysterious, the magical, and the darker corners of the human experience.</p>
+          <p>There are still mysteries to uncover, characters to meet, and stories waiting to find their readers.</p>
+          <p>And in many ways, I feel as though I'm only getting started.</p>
         </article>
-
+        <article class="author-section woman-behind-words">
+          <h2>The Woman Behind the Words</h2>
+          <p>There is more to me than the worlds I create and the characters who inhabit them. Behind every story is a woman with her own experiences, passions, beliefs, and dreams.</p>
+          <div class="woman-behind-grid">
+            <section class="woman-behind-topic">
+              <svg class="woman-behind-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M24 38V19m0 12-9-4m9-3-8-7m8 5 7-8m-7 14 9-8m-9 12v7m0-7c-6 0-11 2-16 5m16-5c6 0 11 2 16 5"/>
+                <path d="M17 8c-5 0-9 4-9 9 0 2 1 4 2 5-2 5 1 10 6 10 2 4 7 5 11 2 4 2 9 0 10-4 5-1 7-6 4-10 2-5-1-10-6-11-2-5-8-6-12-3-2-2-4-2-6-1z"/>
+              </svg>
+              <h3>Family</h3>
+              <p>Family is an important part of my life and a recurring theme throughout my writing. The bonds we share, the challenges we face, and the strength we find in one another often inspire the relationships within my stories.</p>
+            </section>
+            <section class="woman-behind-topic">
+              <svg class="woman-behind-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="18" cy="24" r="10"/>
+                <circle cx="30" cy="24" r="10"/>
+              </svg>
+              <h3>Friends and Connections</h3>
+              <p>I value genuine friendships, meaningful conversations, and the people who encourage us to follow our dreams. Life is richer when we surround ourselves with people who celebrate our individuality and inspire us to grow.</p>
+            </section>
+            <section class="woman-behind-topic">
+              <svg class="woman-behind-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="20"/>
+                <path d="m24 7 10 32L7 19h34L14 39z"/>
+              </svg>
+              <h3>A Fascination with the Unexplained</h3>
+              <p>I've always been drawn to the mysterious side of life. Ancient symbolism, folklore, witchcraft, haunted places, and the possibility that there is more to our world than meets the eye continue to fuel my imagination.</p>
+              <p>Even my tattoos tell stories, reflecting personal meaning, transformation, healing, and my connection to the mystical.</p>
+            </section>
+            <section class="woman-behind-topic">
+              <svg class="woman-behind-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M5 13c6-2 12-.5 19 3v26c-7-3.5-13-4.5-19-2V13zm38 0c-6-2-12-.5-19 3v26c7-3.5 13-4.5 19-2V13z"/>
+                <path d="M10 20c4-.7 8 .1 11 1.5m-11 5c4-.5 8 .3 11 1.7m16-8.2c-4-.7-8 .1-11 1.5m11 5c-4-.5-8 .3-11 1.7"/>
+                <path d="M31 7c5 5 7 10 7 16-2-3-5-5-9-5 2-4 2-8 2-11zM31 7 21 24m9-7 2 3"/>
+              </svg>
+              <h3>Life Outside Ravenloft</h3>
+              <p>When I'm not writing, I'm balancing work, everyday life, and my creative pursuits. I enjoy discovering new stories, exploring creative ideas, connecting with fellow authors, and finding inspiration in unexpected places.</p>
+              <p>I believe we never stop learning, growing, or discovering new things about ourselves. Every chapter of life brings its own lessons, and sometimes those lessons find their way into the stories we tell.</p>
+            </section>
+          </div>
+        </article>
         <article class="author-section why-i-write">
-          <span class="author-icon" aria-hidden="true">✍️</span>
+          <svg class="author-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M38 5C29 9 23 19 18 29l-4 9 9-4C34 29 40 19 43 9l-5-4z"/>
+            <path d="M38 5 17 34m14-20 4 3m-9 5 4 3M22 27l4 3"/>
+            <path d="M8 30h12l2 5v8H6v-8l2-5zM10 30c0-2 2-4 4-4s4 2 4 4M6 36h16"/>
+          </svg>
           <h2>Why I Write</h2>
-          <p>I write because I want readers to believe that magic is truly real.</p>
-          <p>I want them to believe that family and friends fight together and stand beside one another when darkness closes in.</p>
-          <p>Most of all, I want the characters you meet in Ravenloft to feel like people—not names on a page, but friends you cared about and missed when the story ended.</p>
-          <p><strong>If readers close one of my books feeling that way, thenIf readers close one of my books feeling that way, then I've accomplished exactly what I hoped. </strong></p>
+          <p><strong>I write because some stories refuse to remain untold.</strong></p>
+          <p>There is something extraordinary about taking a simple idea and watching it grow into a world filled with people, places, emotions, and possibilities.</p>
+          <p>I've always been fascinated by the delicate balance between light and darkness, the mysteries we cannot explain, and the strength people discover within themselves when faced with the unexpected.</p>
+          <p>Through my writing, I explore family, friendship, loyalty, loss, transformation, and the courage it takes to embrace who we truly are.</p>
+          <p>Magic in my stories is more than spells and ancient rituals. Sometimes, it is found in the bonds we share, the choices we make, and the strength to keep going when everything around us changes.</p>
+          <p>Not every mystery has an answer. Not every darkness can be overcome. Some stories are meant to leave us questioning what we thought we understood.</p>
+          <p>I want my readers to become immersed in the worlds I create. I want them to feel the atmosphere, connect with the characters, experience their struggles, and wonder what might be waiting just beyond the next page.</p>
+          <p>If readers close one of my books and find themselves still thinking about the characters, questioning the mysteries, or wishing they could return to that world, then I've accomplished exactly what I hoped.</p>
+          <p class="why-i-write-final">Because a story doesn't have to end when the final page is turned.</p>
+        </article>
+        <article class="author-section author-shared">
+          <h2>Stories Are Better Shared</h2>
+          <p><strong>One author's success does not diminish another's. There is room for all of us to shine.</strong></p>
+          <p>Being an independent author has shown me the importance of community, encouragement, and genuine connections.</p>
+          <p>Behind every independently published book is someone who has poured their time, imagination, heart, and determination into bringing a story to life. Every author deserves the opportunity to be discovered.</p>
+          <p>That is why I am passionate about supporting fellow independent authors, celebrating their accomplishments, sharing their books, and introducing readers to new voices.</p>
+          <p>Through my website, author spotlights, social media, and newsletters, I hope to create a welcoming space where authors and readers can connect, discover new stories, and celebrate the joy of storytelling.</p>
+          <p>We may write in different genres, create different worlds, and follow different paths, but we share something extraordinary: a love of stories and the courage to share them with others.</p>
+          <p>I believe we accomplish more when we lift one another up rather than compete against one another.</p>
+          <p>There is always room on the bookshelf for another story.</p>
+          <p><strong>Together, we can help independent stories find the readers they deserve.</strong></p>
+          <div class="author-shared-actions">
+            <a class="button" href="guests.html">Meet the Guest Authors</a>
+            <a class="button secondary" href="index.html">Explore the Manor</a>
+          </div>
         </article>
       </div>
     </section>
@@ -272,13 +509,18 @@
     <section class="author-closing">
       <div class="container">
         <div class="author-closing-inner">
-          <p class="eyebrow">Thank You</p>
           <h2>Until Next Time</h2>
-          <p>Whether you've been here from the beginning or you're discovering Ravenloft today, thank you for believing in stories and supporting an independent author.</p>
-          <p>Stories only truly come alive when they are shared with readers. I'm honored to share this world with you, and I hope you'll visit again.</p>
-          <p class="author-signature">— K.G. Rhodes</p>
+          <p><strong>Thank you for being part of my journey.</strong></p>
+          <p>Whether you've been here from the beginning or are discovering my stories for the first time, thank you for believing in the power of storytelling and supporting an independent author.</p>
+          <p>Every book read, every kind word, every review, and every story shared means more than you may realize.</p>
+          <p>There are many more stories waiting to be told, mysteries waiting to be uncovered, and worlds waiting to be explored. I look forward to sharing them with you.</p>
+          <p>Until our paths cross again, may your days be filled with a little magic, a touch of mystery, and the courage to follow your own story.</p>
+          <p>With gratitude and a little magic,</p>
+          <p class="author-signature">K. G. Rhodes</p>
           <div class="author-actions">
-            <a class="button" href="book.html">Begin the Journey</a>
+            <a class="button" href="book.html">Explore My Books</a>
+            <a class="button secondary" href="preview.html">Read a Free Preview</a>
+            <a class="button" href="index.html#sib-form-container">Join My Newsletter</a>
             <a class="button secondary" href="contact.html">Come Say Hello</a>
           </div>
         </div>

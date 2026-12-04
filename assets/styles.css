@@ -94,7 +94,7 @@
   padding: 80px 6%;
   background:
     linear-gradient(rgba(2, 2, 2, 0.94), rgba(2, 2, 2, 0.98)),
-    url("../images/ravenloft-manor-hero.jpg") center/cover fixed;
+    url("images/ravenloft-manor-hero.jpg") center/cover fixed;
   border-top: 1px solid rgba(200, 153, 62, 0.45);
   border-bottom: 1px solid rgba(200, 153, 62, 0.35);
 }

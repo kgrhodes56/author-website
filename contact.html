@@ -48,14 +48,20 @@
       font-size:1.15rem;
       line-height:1.75
     }
+    .contact-intro p{margin:0}
+    .contact-intro p+p{margin-top:1em}
     .contact-grid{
       display:grid;
       grid-template-columns:repeat(2,minmax(0,1fr));
+      grid-auto-rows:1fr;
       gap:26px;
       max-width:1000px;
       margin:auto
     }
     .contact-card{
+      display:flex;
+      flex-direction:column;
+      min-height:320px;
       padding:36px;
       border:1px solid var(--line);
       background:linear-gradient(145deg,rgba(65,10,19,.66),rgba(7,7,7,.98));
@@ -69,16 +75,66 @@
       margin:0 0 26px;
       background:var(--gold)
     }
+    .contact-icon{
+      display:block;
+      width:40px;
+      height:40px;
+      margin:0 0 16px;
+      fill:none;
+      stroke:var(--gold-light);
+      stroke-width:1.6;
+      stroke-linecap:round;
+      stroke-linejoin:round
+    }
     .contact-card h2{
       margin:.1em 0 .55em;
       color:var(--gold-light);
       font-size:1.85rem
     }
     .contact-card p{color:var(--muted);line-height:1.7}
-    .contact-button{margin-top:16px}
+    .contact-button{margin-top:auto;text-align:center}
     .direct-email{max-width:1000px;margin:24px auto 0;padding:18px 20px;text-align:center;border:1px solid rgba(199,154,69,.35);background:rgba(0,0,0,.35);color:var(--muted)}
     .direct-email span{display:block;margin-bottom:5px}
     .direct-email a{color:var(--gold-light);font-weight:700;overflow-wrap:anywhere}
+    .copy-email-button{
+      margin:10px auto 0;
+      padding:7px 12px;
+      border:1px solid rgba(199,154,69,.6);
+      background:rgba(0,0,0,.35);
+      color:var(--gold-light);
+      font:inherit;
+      font-size:.78rem;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      cursor:pointer
+    }
+    .copy-email-button:hover,.copy-email-button:focus-visible{background:rgba(199,154,69,.14);outline:1px solid var(--gold-light);outline-offset:2px}
+    .copy-email-status{min-height:1.4em;margin-top:6px;color:var(--muted);font-size:.9rem}
+    .stay-connected{
+      max-width:860px;
+      margin:34px auto 0;
+      padding:36px 40px;
+      text-align:center;
+      border:1px solid var(--line);
+      background:linear-gradient(145deg,rgba(65,10,19,.62),rgba(7,7,7,.98));
+      box-shadow:0 18px 50px rgba(0,0,0,.38)
+    }
+    .stay-connected h2{margin:0 0 14px;color:var(--gold-light);font-size:2rem}
+    .stay-connected p{max-width:720px;margin:0 auto;color:var(--muted);line-height:1.75}
+    .social-links{display:flex;justify-content:center;gap:14px;margin:22px 0}
+    .social-link{
+      display:inline-flex;
+      align-items:center;
+      gap:9px;
+      padding:10px 16px;
+      border:1px solid rgba(199,154,69,.48);
+      color:var(--gold-light);
+      letter-spacing:.08em;
+      text-transform:uppercase
+    }
+    .social-link:hover,.social-link:focus-visible{background:rgba(199,154,69,.12);outline:1px solid var(--gold-light);outline-offset:2px}
+    .social-link svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .newsletter-button{margin-top:4px;box-shadow:0 0 22px rgba(199,154,69,.16)}
     .request-list{padding-left:1.15rem;color:var(--muted)}
     .request-list li{margin:.5rem 0}
     .reader-note{
@@ -87,7 +143,8 @@
       padding:40px;
       text-align:center;
       border:1px solid var(--line);
-      background:linear-gradient(145deg,rgba(18,18,18,.98),rgba(7,7,7,.98))
+      background:linear-gradient(145deg,rgba(65,10,19,.72),rgba(7,7,7,.98));
+      box-shadow:0 18px 50px rgba(0,0,0,.38)
     }
     .reader-note::before{
       content:"";
@@ -103,6 +160,7 @@
       margin:0 0 18px
     }
     .reader-note p{color:var(--muted);line-height:1.75}
+    .reader-note .reader-signature{margin:8px 0 0;color:var(--gold-light);font-size:1.3rem;font-style:italic}
     .signature-quote{
       padding:72px 0;
       text-align:center;
@@ -126,9 +184,10 @@
       text-transform:uppercase
     }
     @media(max-width:760px){
-      .contact-grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr;grid-auto-rows:auto}
       .contact-section{padding:56px 0}
       .contact-card,.reader-note{padding:27px}
+      .stay-connected{padding:30px 27px}
       .contact-hero{padding:76px 0 54px;background-position:center 30%}
     }
   </style>
@@ -163,34 +222,86 @@
 
   <section class="contact-section">
     <div class="container">
-      <p class="contact-intro">Whether you have finished <em>Ravenloft: The Calling</em>, have a question about the series, would like to discuss an event, or simply want to say hello, I would love to hear from you.</p>
+      <div class="contact-intro">
+        <p>Whether you've stepped into the world of Ravenloft, have a question about my books, are interested in collaborating, would like to discuss an upcoming event, or simply want to say hello, I would love to hear from you.</p>
+        <p>Connecting with readers, fellow authors, and the literary community is one of the most rewarding parts of my writing journey.</p>
+      </div>
 
       <div class="contact-grid">
         <article class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <rect x="5" y="10" width="38" height="28" rx="2"/>
+            <path d="m6 12 18 14 18-14M7 37l13-11m21 11L28 26"/>
+          </svg>
           <h2>Reader Messages</h2>
-          <p>Share your thoughts about Ravenloft, tell me which character stayed with you, or simply stop by to say hello. Every message is read and appreciated.</p>
-          <a class="button contact-button" href="mailto:kgrhodes_author@yahoo.com?subject=Message%20from%20a%20Ravenloft%20Reader">Email K.G. Rhodes</a>
+          <p>Share your thoughts about my books, tell me which character stayed with you, ask a question, or simply stop by to say hello. Every message is read and appreciated.</p>
+          <a class="button contact-button" href="mailto:author@kgrhodesbooks.com?subject=Reader%20Message">EMAIL K. G. RHODES</a>
         </article>
 
         <article class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <rect x="6" y="10" width="36" height="32" rx="2"/>
+            <path d="M6 19h36M16 6v8m16-8v8M14 26h5m10 0h5m-20 8h5m10 0h5"/>
+          </svg>
           <h2>Book Clubs &amp; Events</h2>
-          <p>Interested in inviting K.G. Rhodes to a book club, signing, library program, podcast, interview, or reader event?</p>
+          <p>Interested in inviting me to a book club, book signing, library program, or reader gathering? I would love to discuss the opportunity.</p>
+          <a class="button contact-button" href="mailto:author@kgrhodesbooks.com?subject=Book%20Club%20or%20Event%20Invitation">SEND AN INQUIRY</a>
+        </article>
+
+        <article class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M4 11c7-2 13-.5 20 3v29c-7-3.5-13-4.5-20-2V11zm40 0c-7-2-13-.5-20 3v29c7-3.5 13-4.5 20-2V11z"/>
+            <path d="M9 19c4-.7 8 .1 11 1.5m-11 5c4-.5 8 .3 11 1.7m19-8.2c-4-.7-8 .1-11 1.5m11 5c-4-.5-8 .3-11 1.7"/>
+          </svg>
+          <h2>Indie Author Connections</h2>
+          <p>Are you an independent author interested in connecting, collaborating, or reaching new readers?</p>
           <ul class="request-list">
-            <li>Book clubs and library visits</li>
-            <li>Book signings and reader gatherings</li>
-            <li>Podcasts, interviews, and media requests</li>
+            <li>Author spotlights</li>
+            <li>Guest author features</li>
+            <li>Newsletter swaps</li>
+            <li>Creative collaborations</li>
+            <li>Indie author support</li>
           </ul>
-          <a class="button contact-button" href="mailto:kgrhodes_author@yahoo.com?subject=Ravenloft%20Event%20or%20Interview%20Request">Send an Inquiry</a>
+          <a class="button contact-button" href="mailto:author@kgrhodesbooks.com?subject=Indie%20Author%20Collaboration">LET'S COLLABORATE</a>
+        </article>
+
+        <article class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M24 28a6 6 0 0 0 6-6V11a6 6 0 0 0-12 0v11a6 6 0 0 0 6 6zM12 21a12 12 0 0 0 24 0m-12 12v8m-7 0h14"/>
+          </svg>
+          <h2>Press &amp; Media</h2>
+          <p>For professional inquiries, interviews, podcasts, press coverage, author biographies, and promotional materials.</p>
+          <a class="button contact-button" href="mailto:author@kgrhodesbooks.com?subject=Press%20and%20Media%20Inquiry">MEDIA INQUIRIES</a>
         </article>
       </div>
 
-      <p class="direct-email"><span>Email directly or copy this address:</span><a href="mailto:kgrhodes_author@yahoo.com">kgrhodes_author@yahoo.com</a></p>
+      <p class="direct-email">
+        <span>Direct email</span>
+        <a href="mailto:author@kgrhodesbooks.com">author@kgrhodesbooks.com</a>
+        <button class="copy-email-button" type="button" data-email="author@kgrhodesbooks.com" aria-describedby="copy-email-status">Copy Email</button>
+        <span class="copy-email-status" id="copy-email-status" role="status" aria-live="polite"></span>
+      </p>
+
+      <section class="stay-connected" aria-labelledby="stay-connected-title">
+        <h2 id="stay-connected-title">Stay Connected</h2>
+        <p>The story doesn't have to end here. Follow along for book announcements, upcoming releases, behind-the-scenes glimpses, author spotlights, and a little everyday magic.</p>
+        <div class="social-links">
+          <a class="social-link" href="https://www.tiktok.com/@kgrhodesbook" target="_blank" rel="noopener noreferrer" aria-label="Follow K. G. Rhodes on TikTok">
+            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M29 7v23a8 8 0 1 1-6-7.7v4.3a4 4 0 1 0 2 3.4V7h4zm0 0c1.5 5.3 4.4 8.1 9 8.7v4c-4-.4-7-2-9-4.5"/>
+            </svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+        <a class="button newsletter-button" href="index.html#sib-form-container">Join My Newsletter</a>
+      </section>
 
       <aside class="reader-note">
         <h2>Thank You for Visiting</h2>
-        <p>Whether you have just discovered Ravenloft or have been following the journey from the beginning, thank you for taking the time to visit.</p>
-        <p>Every message, every review, every conversation, and every reader means more than you know. I look forward to hearing from you.</p>
-        <p><strong>— K.G. Rhodes</strong></p>
+        <p>Whether you've just discovered my stories or have been following my journey from the beginning, thank you for taking the time to visit.</p>
+        <p>Every message, every review, every conversation, and every reader means more than you know. I look forward to connecting with you and sharing the stories still waiting to be told.</p>
+        <p>With gratitude and a little magic,</p>
+        <p class="reader-signature"><em>K. G. Rhodes</em></p>
       </aside>
     </div>
   </section>
@@ -207,5 +318,35 @@
   <div class="container">© 2026 K.G. Rhodes. Creator of the Ravenloft series.</div>
 </footer>
 <script src="assets/main.js"></script>
+<script>
+  const copyEmailButton = document.querySelector('.copy-email-button');
+  const copyEmailStatus = document.querySelector('.copy-email-status');
+
+  copyEmailButton.addEventListener('click', async () => {
+    const email = copyEmailButton.dataset.email;
+
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(email);
+      } else {
+        const textArea = document.createElement('textarea');
+        textArea.value = email;
+        textArea.setAttribute('readonly', '');
+        textArea.style.position = 'fixed';
+        textArea.style.opacity = '0';
+        document.body.appendChild(textArea);
+        textArea.select();
+        const copied = document.execCommand('copy');
+        textArea.remove();
+        if (!copied) throw new Error('The browser did not copy the email address.');
+      }
+
+      copyEmailStatus.textContent = 'Email copied to clipboard.';
+    } catch (error) {
+      copyEmailStatus.textContent = 'Copy failed. Please copy the email address manually.';
+      console.error('Copying the contact email failed.', error);
+    }
+  });
+</script>
 </body>
 </html>
