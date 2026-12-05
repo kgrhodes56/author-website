@@ -26,6 +26,56 @@
     .world-page .world-hero-polished .hero-tagline{font-size:clamp(1rem,1.6vw,1.25rem);max-width:760px;margin:0 auto;color:#fff;text-align:center;line-height:1.6}
     .world-page .world-content{max-width:1180px;margin:0 auto;padding:58px 24px 70px}
     .world-page .world-intro-polished{max-width:900px;margin:0 auto 46px;text-align:center;font-size:1.08rem;line-height:1.8;color:#e8dfcf}
+    .world-page .world-intro-polished p{margin:0}
+    .world-page .world-intro-polished p+p{margin-top:1em}
+    .world-page .magic-section,.world-page .winter-creek-section,.world-page .secrets-section{margin:0 0 58px}
+    .world-page .magic-intro,.world-page .winter-creek-intro,.world-page .secrets-intro{max-width:900px;margin:0 auto 34px;text-align:center;color:#e8dfcf;font-size:1.08rem;line-height:1.8}
+    .world-page .magic-intro h2,.world-page .winter-creek-intro h2,.world-page .secrets-intro h2{margin:0 0 22px;color:#f0c96c;font-size:clamp(2.2rem,4vw,3.8rem);line-height:1.15}
+    .world-page .magic-intro p,.world-page .winter-creek-intro p,.world-page .secrets-intro p{margin:0 0 1em}
+    .world-page .magic-intro p:last-child,.world-page .winter-creek-intro p:last-child,.world-page .secrets-intro p:last-child{margin:0;color:#f0ca73}
+    .world-page .winter-creek-map,.world-page .secrets-image{display:block;width:100%;height:auto;border:1px solid rgba(207,161,64,.6);box-sizing:border-box}
+    .world-page .winter-creek-actions,.world-page .secrets-actions{text-align:center}
+    .world-page .winter-creek-actions .button,.world-page .secrets-actions .button{margin-top:22px;font:inherit;cursor:pointer}
+    .world-page .winter-creek-actions .winter-creek-close,.world-page .secrets-actions .secrets-close{margin:30px auto 0}
+    .world-page .winter-creek-actions .button:focus-visible,.world-page .secrets-actions .button:focus-visible,.world-page .map-dialog button:focus-visible,.world-page .map-scroll:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
+    .world-page .winter-creek-details summary,.world-page .secrets-details summary{list-style:none}
+    .world-page .winter-creek-details summary::-webkit-details-marker,.world-page .secrets-details summary::-webkit-details-marker{display:none}
+    .world-page .winter-creek-details .roles-list,.world-page .secrets-details .roles-list{text-align:left}
+    .world-page .winter-creek-details .roles-entry h4{color:#efc86c;font-size:1.3rem}
+    .world-page .secrets-details .roles-entry h3{margin:0;color:#efc86c;font-size:1.3rem;text-align:left}
+    .world-page .winter-creek-details .roles-entry p,.world-page .secrets-details .roles-entry p{color:#e8dfcf;line-height:1.7}
+    .world-page .winter-creek-details .roles-entry .roles-saying,.world-page .secrets-details .roles-entry .roles-saying{color:#f0ca73}
+    .world-page .map-dialog{width:min(1200px,94vw);max-width:94vw;max-height:90vh;padding:0;border:1px solid rgba(207,161,64,.7);background:#18090d;color:#e8dfcf;box-sizing:border-box}
+    .world-page .map-dialog::backdrop{background:rgba(0,0,0,.88)}
+    .world-page .map-toolbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;padding:12px}
+    .world-page .map-toolbar button{width:auto;margin:0;font:inherit;cursor:pointer}
+    .world-page .map-toolbar button:disabled{opacity:.5;cursor:default}
+    .world-page .map-scroll{max-height:65vh;overflow:auto}
+    .world-page .map-scroll img{display:block;width:100%;max-width:none;height:auto}
+    .world-page .magic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+    .world-page .magic-card{display:flex;flex-direction:column;min-width:0;padding:20px;border:1px solid rgba(207,161,64,.48);background:linear-gradient(145deg,rgba(56,9,17,.92),rgba(7,7,7,.98));box-shadow:0 14px 40px rgba(0,0,0,.28);transition:box-shadow .25s ease,border-color .25s ease}
+    .world-page .magic-card:hover,.world-page .magic-card:focus-within{border-color:rgba(237,203,123,.8);box-shadow:0 14px 40px rgba(0,0,0,.35),0 0 22px rgba(207,161,64,.22)}
+    .world-page .magic-card img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain}
+    .world-page .magic-card h3{margin:20px 0 10px;color:#efc86c;font-size:1.65rem;line-height:1.2}
+    .world-page .magic-card>p{margin:0 0 22px;color:#eee6d8;line-height:1.75}
+    .world-page .magic-toggle{margin-top:auto;font:inherit;text-align:center;cursor:pointer}
+    .world-page .magic-toggle:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
+    .world-page .magic-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s ease,visibility 0s linear .3s}
+    .world-page .magic-panel.is-open{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .3s ease,visibility 0s}
+    .world-page .magic-panel>div{min-height:0;overflow:hidden}
+    .world-page .magic-panel h4{margin:18px 0 0;color:#efc86c;font-size:1.3rem}
+    .world-page .magic-panel p{margin:18px 0 0;color:#e8dfcf;line-height:1.7}
+    .world-page .roles-content{margin-top:24px;padding:clamp(24px,4vw,40px);border:1px solid rgba(207,161,64,.48);background:linear-gradient(145deg,rgba(56,9,17,.92),rgba(7,7,7,.98));box-shadow:0 14px 40px rgba(0,0,0,.28)}
+    .world-page .roles-content h3{margin:0 0 26px;color:#f0c96c;text-align:center;font-size:clamp(1.8rem,3vw,2.4rem)}
+    .world-page .roles-list{max-width:820px;margin:auto}
+    .world-page .roles-entry+.roles-entry{margin-top:26px;padding-top:26px;border-top:1px solid rgba(207,161,64,.3)}
+    .world-page .roles-entry h4{margin:0}
+    .world-page .roles-entry p{margin:12px 0 0}
+    .world-page .roles-entry .roles-saying,.world-page .magic-panel .gift-saying{color:#f0ca73;font-style:italic}
+    .world-page .roles-close,.world-page .winter-creek-close,.world-page .secrets-close{display:block;width:fit-content;margin:30px auto 0;font:inherit;cursor:pointer}
+    .world-page .roles-close:focus-visible,.world-page .winter-creek-close:focus-visible,.world-page .secrets-close:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
+    @media(max-width:760px){.world-page .magic-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){.world-page .magic-card,.world-page .magic-panel,.world-page .magic-panel.is-open{transition:none}}
     .world-page .world-grid-polished{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
     .world-page .world-card-polished{background:linear-gradient(145deg,rgba(37,8,13,.88),rgba(7,7,7,.96));border:1px solid rgba(207,161,64,.48);padding:30px 30px 32px;min-height:205px;box-shadow:0 14px 40px rgba(0,0,0,.28)}
     .world-page .world-card-polished:before{content:"";display:block;width:72px;height:1px;background:#d1a13f;margin-bottom:22px}
@@ -49,19 +99,45 @@
   .world-page .shadows-heading{text-align:center;max-width:760px;margin:0 auto 38px}
   .world-page .shadows-heading .eyebrow{color:#bd6872}
   .world-page .shadows-heading h2{margin:8px 0 14px;color:#f0ca73;font-size:clamp(2.3rem,5vw,4rem)}
-  .world-page .shadows-heading p:last-child{margin:0;color:#e8dccb;font-size:1.08rem;line-height:1.75}
-  .world-page .shadows-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-  .world-page .shadow-card{position:relative;min-height:260px;padding:34px;overflow:hidden;border:1px solid rgba(164,52,66,.7);background:linear-gradient(145deg,rgba(42,7,13,.96),rgba(5,5,5,.98));box-shadow:0 20px 45px rgba(0,0,0,.35)}
+  .world-page .shadows-intro p{margin:0 0 1em;color:#e8dccb;font-size:1.08rem;line-height:1.75}
+  .world-page .shadows-intro p:last-child{margin:0;color:#f0ca73}
+  .world-page .shadows-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .world-page .shadow-card{position:relative;min-width:0;padding:20px;overflow:hidden;border:1px solid rgba(164,52,66,.7);background:linear-gradient(145deg,rgba(42,7,13,.96),rgba(5,5,5,.98));box-shadow:0 20px 45px rgba(0,0,0,.35);transition:border-color .25s ease,box-shadow .25s ease}
+  .world-page .shadow-card:hover{border-color:rgba(237,203,123,.8);box-shadow:0 20px 45px rgba(0,0,0,.35),0 0 22px rgba(207,161,64,.22)}
   .world-page .shadow-card::after{content:"";position:absolute;right:-55px;bottom:-75px;width:180px;height:180px;border:1px solid rgba(212,166,65,.16);border-radius:50%}
   .world-page .shadow-symbol{margin:0 0 18px;color:#bd6872;font-size:1.45rem;letter-spacing:.18em}
   .world-page .shadow-card h3{margin:0 0 12px;color:#f0ca73;font-size:2rem}
   .world-page .shadow-card p{position:relative;z-index:1;margin:0;color:#eadfce;font-size:1.05rem;line-height:1.72}
-  .world-page .shadow-book{display:inline-block;margin-top:24px;padding-top:12px;border-top:1px solid rgba(212,166,65,.32);color:#bd9b58;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .world-page .shadow-card .shadow-subtitle{color:#f0ca73;font-style:italic}
+  .world-page .shadow-card .shadow-appearance{margin:12px 0 18px;color:#bd9b58;font-size:.95rem}
+  .world-page .shadow-card .shadow-description p+p{margin-top:14px}
+  .world-page .shadow-card .shadow-description .shadow-saying{color:#f0ca73;font-style:italic}
   .world-page .shadows-future{margin:28px 0 0;text-align:center;color:#bcae9a;font-style:italic}
-  @media(max-width:760px){.world-page .shadows-section{padding:56px 18px}.world-page .shadows-grid{grid-template-columns:1fr}.world-page .shadow-card{min-height:auto;padding:28px 24px}}
-  .world-page .shadow-image{margin:-34px -34px 28px;height:440px;overflow:hidden;border-bottom:1px solid rgba(212,166,65,.3);background:#020202}
-  .world-page .shadow-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
-  @media(max-width:760px){.world-page .shadow-image{margin:-28px -24px 24px;height:420px}}
+  @media(max-width:760px){.world-page .shadows-section{padding:56px 18px}.world-page .shadows-grid{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){.world-page .shadow-card{transition:none}}
+  .world-page .shadow-image{width:100%;aspect-ratio:3/4;margin:0 0 24px;background:#020202}
+  .world-page .shadow-image img{display:block;width:100%;height:100%;object-fit:contain}
+  .world-page .journal-intro{max-width:760px;margin:48px auto 0;text-align:center;color:#e8dccb;font-size:1.08rem;line-height:1.75}
+  .world-page .journal-intro h3{margin:0 0 18px;color:#f0ca73;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2}
+  .world-page .journal-intro p{margin:0 0 1em}
+  .world-page .journal-intro p:last-child{margin:0;color:#f0ca73}
+  .world-page .journal-instruction{margin:16px 0 0;color:#e8dccb;font-size:.9rem;text-align:center}
+  .world-page .journal-open{width:auto;max-width:100%;margin-top:20px;font:inherit;cursor:pointer}
+  .world-page .journal-open:focus-visible,.world-page .journal-artifact:focus-visible{outline:2px solid #f0ca73;outline-offset:4px}
+  .world-page .mysteries-section{border-bottom:1px solid rgba(212,166,65,.35);background:linear-gradient(90deg,transparent 35%,rgba(5,3,7,.55) 60%,rgba(5,3,7,.55)),url('images/world-unsolved-mysteries.png') left top/100% auto no-repeat #10050a}
+  .world-page .mysteries-image{display:none}
+  .world-page .mysteries-content{box-sizing:border-box;max-width:710px;min-height:56.3vw;margin-left:50%;padding:clamp(36px,4vw,72px);display:flex;flex-direction:column;justify-content:center;color:#f4eee2;font-size:1.04rem;line-height:1.65}
+  .world-page .mysteries-content h2{margin:0 0 18px;color:#f0ca73;font-size:clamp(2.2rem,3.5vw,3.6rem);line-height:1.15}
+  .world-page .mysteries-content p{margin:0 0 1em}
+  .world-page .mysteries-questions{list-style:none;padding:0;margin:0 0 1em}
+  .world-page .mysteries-questions li{position:relative;padding-left:1.5em}
+  .world-page .mysteries-questions li+li{margin-top:.35em}
+  .world-page .mysteries-questions li::before{content:"✦";position:absolute;left:0;color:#d4a641}
+  .world-page .mysteries-content .mysteries-saying{color:#f0ca73;font-style:italic}
+  .world-page .mysteries-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .world-page .mysteries-actions .button{width:auto;box-sizing:border-box;text-align:center}
+  .world-page .mysteries-actions .button:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
+  @media(max-width:1100px){.world-page .mysteries-section{background:#10050a}.world-page .mysteries-image{display:block;width:100%;height:auto}.world-page .mysteries-content{min-height:0;max-width:760px;margin:0 auto;padding:36px 24px 48px}}
   
   /* Jacob's Journal Artifact */
   .journal-artifact-wrapper {
@@ -69,6 +145,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
+    max-width: 360px;
+    margin: 24px auto 0;
     padding: 34px 20px;
     border: 1px dashed rgba(212, 166, 65, 0.25);
     background: rgba(5, 5, 5, 0.4);
@@ -125,8 +203,8 @@
       inset -8px 0 12px rgba(0, 0, 0, 0.55),
       inset 8px 0 12px rgba(0, 0, 0, 0.45),
       0 18px 45px rgba(0, 0, 0, 0.85),
-      0 0 40px rgba(180, 200, 220, 0.4),
-      0 0 60px rgba(160, 190, 220, 0.22);
+      0 0 30px rgba(207, 161, 64, 0.3),
+      0 0 50px rgba(207, 161, 64, 0.14);
   }
 
   .journal-artifact:active {
@@ -519,14 +597,266 @@
 <main>
   <section class="world-hero-polished">
     <div>
-      <p class="eyebrow">Book One: The Calling</p>
+      <p class="eyebrow">EXPLORE THE RAVENLOFT UNIVERSE</p>
       <h1>The World of Ravenloft</h1>
-      <p class="hero-tagline">An old manor. A family inheritance. Secrets that refuse to remain buried.</p>
+      <p class="hero-tagline">Ancient magic. Family legacies. Hidden worlds. Secrets that refuse to remain buried.</p>
     </div>
   </section>
 
   <section class="world-content">
-    <p class="world-intro-polished">This spoiler-light introduction reveals only what belongs to <em>Ravenloft: The Calling</em>. Step inside, meet the people drawn together by Ravenloft, and discover the mystery without opening doors meant for later books.</p>
+    <div class="world-intro-polished">
+      <p>Welcome to the world of Ravenloft, where ancient magic awakens, family legacies unfold, and secrets refuse to remain buried.</p>
+      <p>Explore the people, places, mysteries, and supernatural forces that shape the Ravenloft universe. From the first whispers of The Calling to the awakening powers of The Rising, every discovery opens another door.</p>
+      <p>This guide offers a spoiler-light introduction to the published books, leaving the deepest mysteries for you to discover within their pages.</p>
+    </div>
+
+    <section class="magic-section" aria-labelledby="magic-title">
+      <div class="magic-intro">
+        <h2 id="magic-title">The Magic of Ravenloft</h2>
+        <p>Magic in Ravenloft is more than the casting of spells. It lives within bloodlines, ancient symbols, forgotten memories, and the bonds that connect people to one another.</p>
+        <p>Some inherit extraordinary gifts. Others discover that their magic carries an ancient purpose. But Ravenloft possesses a magic of its own.</p>
+        <p><em>It remembers. It recognizes. It chooses.</em></p>
+      </div>
+      <div class="magic-grid">
+        <article class="magic-card">
+          <img src="images/world-ancient-roles.png" alt="An ancient book, key, and armillary sphere in a candlelit room.">
+          <h3>Ancient Roles</h3>
+          <p>Discover the ancient responsibilities carried by those whose magic serves a greater purpose. From protecting magical boundaries to preserving forgotten knowledge, each role holds its own significance.</p>
+          <button class="button magic-toggle" type="button" aria-expanded="false" aria-controls="ancient-roles-panel">Discover the Roles</button>
+        </article>
+        <article class="magic-card">
+          <img src="images/world-magical-gifts.png" alt="Glowing potions, crystals, and herbs surrounded by violet mist.">
+          <h3>Magical Gifts</h3>
+          <p>Explore the extraordinary abilities woven into the magical bloodlines of Ravenloft. Some gifts are inherited, others awaken, and some remain waiting to be discovered.</p>
+          <button class="button magic-toggle" type="button" aria-expanded="false" aria-controls="magical-gifts-panel">Explore the Gifts</button>
+        </article>
+        <article class="magic-card">
+          <img src="images/world-living-magic.png" alt="A moonlit manor beyond standing stones and a glowing magical circle.">
+          <h3>Living Magic</h3>
+          <p>Ravenloft is more than a manor. Ancient magic lives within its walls, woven into its foundations and connected to those who call it home.</p>
+          <button class="button magic-toggle" type="button" aria-expanded="false" aria-controls="living-magic-panel">Uncover the Magic</button>
+        </article>
+      </div>
+      <div class="magic-panel" id="ancient-roles-panel" role="region" aria-labelledby="ancient-roles-title" aria-hidden="true">
+        <div>
+          <div class="roles-content">
+            <h3 id="ancient-roles-title">Ancient Roles</h3>
+            <div class="roles-list">
+              <section class="roles-entry">
+                <h4>The Anchor</h4>
+                <p>The Anchor brings stability when magic threatens to become overwhelming. Rather than controlling the power of others, the Anchor helps them find balance and strength within their own abilities.</p>
+                <p class="roles-saying">The true strength of an Anchor lies not in the power to destroy, but in the ability to hold together what threatens to fall apart.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Witch of Ravenloft</h4>
+                <p>Known in the old records as the Ancient Witch of the House, this role is among Ravenloft's oldest mysteries. In every generation, the manor bonds with a single witch whose magic becomes part of its very existence.</p>
+                <p>The Witch of Ravenloft is more than a protector. She is its living voice, its resonance, and the heartbeat of its ancient magic.</p>
+                <p class="roles-saying">Some witches inherit a home. Others become part of its soul.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Gatekeeper</h4>
+                <p>The Gatekeeper possesses the ancient ability to command thresholds, opening and closing passages and folding the distance between places. This extraordinary magic carries a responsibility that requires patience, understanding, and control.</p>
+                <p class="roles-saying">Not every doorway is meant to be opened, and not every path is meant to be followed. The wisdom of a Gatekeeper lies in knowing the difference.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Guardian</h4>
+                <p>Entrusted with the protection of the Heartstone, the Guardian stands between Ravenloft and the forces that threaten it. Through protective magic, the Guardian safeguards its boundaries and determines what may pass through them.</p>
+                <p class="roles-saying">The strength of a Guardian is not measured by what they can defeat, but by what they refuse to let fall.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Keeper of Old Runes</h4>
+                <p>The Keeper of Old Runes possesses knowledge of the ancient symbols and magical patterns woven into Ravenloft's foundations. Through understanding these forgotten arts, the Keeper preserves magical knowledge and understands the intricate workings of wards and protective enchantments.</p>
+                <p class="roles-saying">A rune is more than a symbol carved in stone. It is a memory given form, carrying knowledge that time itself could not erase.</p>
+              </section>
+            </div>
+            <button class="button secondary roles-close" type="button">Close Ancient Roles</button>
+          </div>
+        </div>
+      </div>
+      <div class="magic-panel" id="magical-gifts-panel" role="region" aria-labelledby="magical-gifts-title" aria-hidden="true">
+        <div>
+          <div class="roles-content">
+            <h3 id="magical-gifts-title">Magical Gifts</h3>
+            <div class="roles-list">
+              <section class="roles-entry">
+                <h4>Healing Magic</h4>
+                <p>Healing magic reaches into the living essence of plants, creatures, and people. Those who possess this gift can sense pain, mend injuries, and restore life weakened by harm. Yet healing requires compassion, patience, and an understanding of one's own limitations.</p>
+                <p class="gift-saying">The greatest healers understand that mending another should never mean breaking themselves.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Telekinesis</h4>
+                <p>Telekinesis is the ability to move and manipulate objects through magical will without physical contact. Mastering this gift requires concentration, patience, and precision. Its greatest potential lies not in the amount of power released, but in how carefully that power is directed.</p>
+                <p class="gift-saying">True mastery is not found in moving mountains, but in knowing how much strength it takes to move a single feather.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Heart Magic</h4>
+                <p>Heart magic reaches beyond spoken words, sensing emotions, hidden truths, and the invisible bonds connecting one soul to another. Those who possess this gift can recognize the strength of love, the wounds left by grief, and the darkness that threatens those connections.</p>
+                <p class="gift-saying">The heart hears what words cannot express and recognizes what silence cannot hide.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Elemental Magic</h4>
+                <p>Elemental magic draws upon the natural forces of the world. Fire, water, wind, and lightning each carry their own power and purpose. These forces can offer protection or unleash destruction, depending on how they are wielded.</p>
+                <p class="gift-saying">To command an element is to understand its nature, respect its power, and recognize when to let it rest.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Sight &amp; Dreamwalking</h4>
+                <p>The Sight allows certain witches to perceive what remains hidden from others. Through visions and glimpses of the unseen, they may discover truths beyond ordinary perception. Dreamwalking reaches further, allowing passage into dreams, memories, and visions.</p>
+                <p class="gift-saying">Not everything hidden wishes to be found, and not every vision reveals the whole truth.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Restoration Magic</h4>
+                <p>Restoration magic recognizes the original form of damaged objects and structures. Through this gift, wood, stone, and metal can be mended, preserving the history held within them. Its purpose is not to replace what has been damaged, but to restore what can still be saved.</p>
+                <p class="gift-saying">Even broken things remember what they once were. Restoration begins by listening to that memory.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Chaos Magic</h4>
+                <p>Chaos magic is the unpredictable force of change. It can disrupt established patterns, break destructive cycles, and create possibilities where none seemed to exist. Though often misunderstood, chaos is not inherently dark or destructive. Sometimes change is necessary for healing to begin.</p>
+                <p class="gift-saying">Chaos invites Change. Change invites Healing.</p>
+              </section>
+            </div>
+            <button class="button secondary roles-close" type="button">Close Magical Gifts</button>
+          </div>
+        </div>
+      </div>
+      <div class="magic-panel" id="living-magic-panel" role="region" aria-labelledby="living-magic-title" aria-hidden="true">
+        <div>
+          <div class="roles-content">
+            <h3 id="living-magic-title">Living Magic</h3>
+            <div class="roles-list">
+              <section class="roles-entry">
+                <h4>The Living Manor</h4>
+                <p>Ravenloft is more than stone, timber, and ancient architecture. She possesses a consciousness of her own, capable of remembering, grieving, protecting, and forming bonds with those she chooses. Her magic breathes through her walls, whispers through her corridors, and responds to the lives, emotions, and awakening powers of those within.</p>
+                <p class="gift-saying">Most houses shelter the lives within them. Ravenloft shares in those lives.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Ancient Wards</h4>
+                <p>Older than the Hawthorne bloodline and Winter Creek itself, Ravenloft's wards form layers of magical protection woven into her very foundations. They recognize bloodlines, respond to magical connections, and shield those within their boundaries. These ancient protections require care, renewal, and understanding.</p>
+                <p class="gift-saying">The strongest walls are not always built of stone. Some are woven from magic, memory, and belonging.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Heartstone</h4>
+                <p>Hidden within Ravenloft lies the Heartstone, an ancient source of extraordinary magic. Connected to the manor's protective enchantments, it recognizes forgotten bloodlines, responds to magical bonds, and possesses the power to awaken gifts long dormant. Its true nature remains one of Ravenloft's deepest mysteries.</p>
+                <p class="gift-saying">The Heartstone does not simply hold power. It remembers what the world has forgotten.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Calling</h4>
+                <p>Ravenloft remembers those connected to her magic, even when they have forgotten her. Through ancient bonds, forgotten memories, and the awakening of dormant gifts, she draws those she recognizes toward her doors. What begins as a journey home may become the discovery of a purpose never imagined.</p>
+                <p class="gift-saying">You may forget Ravenloft, but Ravenloft never forgets you.</p>
+              </section>
+            </div>
+            <button class="button secondary roles-close" type="button">Close Living Magic</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="winter-creek-section" aria-labelledby="winter-creek-title">
+      <div class="winter-creek-intro">
+        <h2 id="winter-creek-title">Explore Winter Creek</h2>
+        <p>Nestled between the mountains and the sea, Winter Creek is a coastal town where everyday life exists alongside extraordinary mysteries.</p>
+        <p>From the welcoming warmth of the Driftwood Café to the distant lighthouse overlooking the harbor, every street holds a story. Beyond the town, surrounded by acres of woodland, Ravenloft watches quietly over the landscape.</p>
+        <p>Explore the places where friendships are formed, secrets are uncovered, and the ordinary meets the extraordinary.</p>
+        <p><em>Every town has its secrets. Winter Creek has more than most.</em></p>
+      </div>
+      <img class="winter-creek-map" src="images/winter-creek-map.png" alt="Illustrated map of Winter Creek, Ravenloft Manor, and the surrounding coast, with a legend of key locations.">
+      <div class="winter-creek-actions">
+        <a class="button" id="view-winter-creek-map" href="images/winter-creek-map.png" aria-haspopup="dialog">View Full Map</a>
+        <details class="winter-creek-details">
+          <summary class="button secondary">Discover Winter Creek</summary>
+          <div class="roles-content">
+            <div class="roles-list">
+              <section class="roles-entry">
+                <h4>The Boardwalk</h4>
+                <p>Stretching along the waterfront, Winter Creek's boardwalk is home to local shops, familiar faces, and breathtaking views of the sea. The scent of saltwater drifts through the air, while the distant lighthouse stands watch beyond the harbor.</p>
+                <p>Here, the rhythm of everyday life continues, seemingly untouched by the ancient magic that surrounds the town.</p>
+                <p class="roles-saying">Even the most ordinary places can hold extraordinary secrets.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Driftwood Café</h4>
+                <p>Overlooking the waterfront, the Driftwood Café offers a welcoming retreat from the coastal winds. The aroma of freshly brewed coffee, familiar conversations, and the warmth of friendship make it a gathering place for the people of Winter Creek.</p>
+                <p>Amid the mysteries and uncertainties of their lives, it offers a comforting reminder of the simple pleasures that make a place feel like home.</p>
+                <p class="roles-saying">Sometimes the greatest magic is found in a warm cup of coffee and the company of a friend.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Apothecary</h4>
+                <p>Tucked among the shops of Winter Creek, the apothecary welcomes visitors with the familiar scents of sage, rosemary, and dried citrus. Bundles of herbs hang from the ceiling, creating an atmosphere of warmth and old traditions.</p>
+                <p>Yet beneath its comforting appearance lies an air of mystery. Some who enter may find more than they were searching for.</p>
+                <p class="roles-saying">Not every remedy comes in a bottle, and not every secret belongs on a shelf.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Lighthouse</h4>
+                <p>Rising from a secluded island beyond Winter Creek Harbor, the lighthouse stands as a familiar landmark against the coastal mist. Its white stone tower and dark lantern room overlook the restless sea, casting a steady beam across the waves.</p>
+                <p>For generations, its light has guided those navigating the waters. Yet there may be more to this solitary beacon than the townspeople realize.</p>
+                <p class="roles-saying">Some lights guide us home. Others call us toward the unknown.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>Downtown Winter Creek</h4>
+                <p>Beyond the waterfront, the heart of Winter Creek is filled with local businesses, charming storefronts, and familiar gathering places. The town's clock tower and fountain stand among streets that connect generations of residents.</p>
+                <p>From the police station and hospital to the bakery and small independent shops, downtown reflects the everyday lives of its people. Yet behind familiar smiles and friendly conversations, some memories of the town's past remain carefully guarded.</p>
+                <p class="roles-saying">Time moves forward, but the past never truly leaves Winter Creek.</p>
+              </section>
+              <section class="roles-entry">
+                <h4>The Ravenloft Estate</h4>
+                <p>Beyond the bustling streets of Winter Creek, a winding road leads through acres of woodland toward Ravenloft. Surrounded by towering trees, secluded grounds, and an ancient family cemetery, the estate offers a world apart from the coastal town.</p>
+                <p>Though the manor can be glimpsed from parts of Winter Creek, the grounds hold mysteries that few outsiders have ever discovered.</p>
+                <p class="roles-saying">The road to Ravenloft may end at her doors, but the journey is only beginning.</p>
+              </section>
+            </div>
+            <button class="button secondary winter-creek-close" type="button">Close Winter Creek</button>
+          </div>
+        </details>
+      </div>
+      <dialog class="map-dialog" aria-labelledby="map-dialog-title">
+        <div class="map-toolbar">
+          <span id="map-dialog-title">Winter Creek Map</span>
+          <button class="button secondary" type="button" id="map-zoom-out" aria-label="Zoom out">−</button>
+          <output id="map-zoom-level" aria-live="polite">100%</output>
+          <button class="button secondary" type="button" id="map-zoom-in" aria-label="Zoom in">+</button>
+          <form method="dialog"><button class="button secondary" type="submit">Close Map</button></form>
+        </div>
+        <div class="map-scroll" tabindex="0" role="region" aria-label="Scrollable Winter Creek map">
+          <img src="images/winter-creek-map.png" alt="Illustrated map of Winter Creek, Ravenloft Manor, and the surrounding coast, with a legend of key locations.">
+        </div>
+      </dialog>
+    </section>
+
+    <section class="secrets-section" aria-labelledby="secrets-title">
+      <div class="secrets-intro">
+        <h2 id="secrets-title">Secrets of Ravenloft</h2>
+        <p>Within Ravenloft's walls lies a wealth of knowledge passed down through generations. Ancient grimoires, mysterious artifacts, and forgotten teachings preserve fragments of a magical history that stretches far beyond the Hawthorne family.</p>
+        <p>Some secrets have been carefully guarded. Others have been lost to time, waiting for someone to rediscover them.</p>
+        <p><em>Knowledge is a powerful inheritance, but wisdom lies in knowing what to do with it.</em></p>
+      </div>
+      <img class="secrets-image" src="images/world-secrets-of-ravenloft.png" alt="An open grimoire surrounded by books, crystals, candles, and magical artifacts.">
+      <div class="secrets-actions">
+        <details class="secrets-details">
+          <summary class="button secondary">Unlock the Secrets</summary>
+          <div class="roles-content">
+            <div class="roles-list">
+              <section class="roles-entry">
+                <h3>The Grimoires</h3>
+                <p>Within the pages of Ravenloft's ancient grimoires lie generations of magical knowledge. Handwritten teachings, spells, personal discoveries, and carefully recorded warnings preserve the wisdom of witches who came before.</p>
+                <p>More than collections of magic, these books carry the experiences, hopes, and lessons of those who left them behind, guiding future generations as they discover their own gifts.</p>
+                <p class="roles-saying">Ink may fade and pages may age, but the wisdom within can outlive those who wrote it.</p>
+              </section>
+              <section class="roles-entry">
+                <h3>Magical Artifacts</h3>
+                <p>Within Ravenloft, even seemingly ordinary objects may carry extraordinary significance. Ancient heirlooms and enchanted objects hold connections to the past, preserving traces of magic and the memories of those who once possessed them.</p>
+                <p>Some serve as instruments of protection, while others hold mysteries that have yet to be understood. Their true significance is not always apparent to those who discover them.</p>
+                <p class="roles-saying">An object's greatest treasure may not be its beauty, but the magic it remembers.</p>
+              </section>
+              <section class="roles-entry">
+                <h3>Forgotten Knowledge</h3>
+                <p>Not all of Ravenloft's history has survived the passage of time. Ancient teachings, forgotten abilities, and fragments of magical history remain scattered throughout old records and hidden places.</p>
+                <p>As new generations discover their gifts, knowledge once thought lost begins to surface. Each discovery brings a greater understanding of the past, yet often leaves more questions than answers.</p>
+                <p class="roles-saying">What time has forgotten, magic may yet remember.</p>
+              </section>
+            </div>
+            <button class="button secondary secrets-close" type="button">Close Secrets</button>
+          </div>
+        </details>
+      </div>
+    </section>
 
     <div class="world-grid-polished">
       <article class="world-card-polished">
@@ -560,44 +890,95 @@
     <p>The house remembers. Even if they don't.</p>
   </section>
 
-  <section class="world-content">
-    <div class="section-heading">
-      <p class="eyebrow">Meet the people of Book One</p>
-      <h2>The Families of Ravenloft</h2>
-    </div>
-    <div class="world-grid-polished">
-      <article class="world-card-polished"><h2>The Hawthornes</h2><p><strong>Ezra, Astrid, and Symphony Hawthorne</strong> return to Ravenloft carrying memories, grief, and questions the manor may finally be ready to answer.</p></article>
-      <article class="world-card-polished"><h2>Rain Hart</h2><p>Rain brings her own strength, perspective, and place within the lives unfolding around Ravenloft.</p></article>
-      <article class="world-card-polished"><h2>Dale Thornwick</h2><p>Dale's loyalty and courage become part of a journey larger than any one person expects.</p></article>
-      <article class="world-card-polished"><h2>Orion Lockwood</h2><p>Orion enters Ravenloft's story carrying a name, a history, and truths that unfold in their own time.</p></article>
-      <article class="world-card-polished"><h2>Corvin Ashfall</h2><p>Corvin Ashfall is connected to Ravenloft's widening mystery, though not every answer should be revealed before the story begins.</p></article>
-      <article class="world-card-polished"><h2>Meet Them in the Story</h2><p>Their histories, relationships, and choices are best discovered in the pages of <em>Ravenloft: The Calling</em>.</p></article>
-    </div>
-  </section>
-
-
   <section class="shadows-section" aria-labelledby="shadows-title">
     <div class="shadows-inner">
       <div class="shadows-heading">
         <p class="eyebrow">Those Who Move in Darkness</p>
         <h2 id="shadows-title">The Shadows of Ravenloft</h2>
-        <p>Ravenloft's legacy is shaped not only by those who defend it, but by the shadows determined to claim its power.</p>
+        <div class="shadows-intro">
+          <p>Where ancient magic thrives, darkness is never far behind.</p>
+          <p>Some seek power for themselves. Others emerge from forgotten places, carrying intentions that reach beyond human understanding. Each threatens the delicate balance Ravenloft has guarded for generations.</p>
+          <p>Not every enemy wears a monstrous face, and not every shadow can be banished by light.</p>
+          <p><em>Darkness takes many forms. The most dangerous are not always the ones we recognize.</em></p>
+        </div>
       </div>
       <div class="shadows-grid">
-        <article class="shadow-card"><div class="shadow-image"><img src="assets/images/jacob-villain.png" alt="Jacob, the Dark Witch"></div><p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p><h3>Jacob</h3><p>A name tied to the darkness gathering beyond Ravenloft's doors. His motives and connection to the manor are best uncovered within the story.</p><span class="shadow-book">Appears in Book One</span></article>
-        <div class="journal-artifact-wrapper">
-          <button class="journal-artifact" aria-label="Open Jacob's Journal">
-            <span class="journal-book-spine"></span>
-            <span class="journal-book-cover">
-              <span class="journal-emblem">✦</span>
-            </span>
-          </button>
-          <p class="journal-caption">Recovered Journal</p>
-        </div>
-        <article class="shadow-card"><div class="shadow-image"><img src="assets/images/devourer-villain.png" alt="The Devourer, an Ancient Hunger"></div><p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p><h3>The Devourer</h3><p>Partially formed and dripping void, the Devourer is an ancient hunger forcing itself through a wound in the veil.</p><span class="shadow-book">Appears in Book One</span></article>
-        <article class="shadow-card"><div class="shadow-image"><img src="assets/images/the-architect.png" alt="The Architect, Builder of the Lock"></div><p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p><h3>The Architect</h3><p>The ancient designer of the lock that imprisoned him. He knows every flaw and waits patiently for the one mistake that will set him free.</p><span class="shadow-book">Appears in Book Two</span></article>
+        <article class="shadow-card">
+          <div class="shadow-image"><img src="images/world-jacob-tully.png" alt="Jacob Tully, the Dark Witch."></div>
+          <p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p>
+          <h3>Jacob Tully</h3>
+          <p class="shadow-subtitle">The Dark Witch</p>
+          <p class="shadow-appearance">Appears in: The Calling &amp; The Rising</p>
+          <div class="shadow-description">
+            <p>Driven by ambition and an insatiable thirst for power, Jacob Tully embraces the darker paths of magic. His knowledge of ancient forces makes him a dangerous adversary, while his connection to Ravenloft's past makes his intentions all the more unsettling.</p>
+            <p>For Jacob, magic is not an inheritance to protect. It is a power to possess.</p>
+            <p class="shadow-saying">Ambition becomes dangerous when power matters more than the price of obtaining it.</p>
+          </div>
+        </article>
+        <article class="shadow-card">
+          <div class="shadow-image"><img src="images/world-the-devourer.png" alt="The Devourer, an ancient hunger beyond the veil."></div>
+          <p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p>
+          <h3>The Devourer</h3>
+          <p class="shadow-subtitle">An Ancient Hunger Beyond the Veil</p>
+          <p class="shadow-appearance">Appears in: The Calling</p>
+          <div class="shadow-description">
+            <p>Emerging from beyond the veil, the Devourer embodies an ancient and relentless hunger. A creature of darkness, its presence threatens the delicate boundaries between worlds and the magic that protects Ravenloft.</p>
+            <p>Neither compassion nor reason can satisfy its hunger. Its arrival serves as a terrifying reminder of the dangers of awakening forces beyond one's understanding.</p>
+            <p class="shadow-saying">Some doors conceal forgotten wonders. Others imprison things that should never be set free.</p>
+          </div>
+        </article>
+        <article class="shadow-card">
+          <div class="shadow-image"><img src="images/world-the-architect.png" alt="The Architect, a shadowy figure with a fractured form."></div>
+          <p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p>
+          <h3>The Architect</h3>
+          <p class="shadow-subtitle">Builder of Lies. Designer of Endings.</p>
+          <p class="shadow-appearance">Introduced in: The Rising</p>
+          <div class="shadow-description">
+            <p>Existing between shadows and moments, the Architect is a mysterious entity woven from stolen power and broken purpose. Calculating and manipulative, he threatens more than the ancient magic of Ravenloft.</p>
+            <p>His intentions remain concealed beneath layers of deception, leaving those who encounter him questioning the very nature of what they believe to be true.</p>
+            <p class="shadow-saying">The most dangerous lies are those that make us question the truth we once trusted.</p>
+          </div>
+        </article>
+      </div>
+      <div class="journal-intro">
+        <h3>The Recovered Journal of Jacob Tully</h3>
+        <p>Not every secret of Ravenloft is preserved within its grimoires.</p>
+        <p>Within these pages lie fragments of Jacob Tully's thoughts, ambitions, and fascination with forbidden magic. They offer a glimpse into the mind of a man whose pursuit of power would lead him down a dangerous path.</p>
+        <p><em>Some secrets were never meant to be written. Others were never meant to be read.</em></p>
+      </div>
+      <div class="journal-artifact-wrapper">
+        <button class="journal-artifact" aria-label="Open Jacob's Journal">
+          <span class="journal-book-spine"></span>
+          <span class="journal-book-cover">
+            <span class="journal-emblem">✦</span>
+          </span>
+        </button>
+        <p class="journal-caption">Recovered Journal</p>
+        <p class="journal-instruction">Click the journal to explore its pages.</p>
+        <button class="button journal-open" type="button">Open the Journal</button>
       </div>
       <p class="shadows-future">More shadows will emerge as the Ravenloft series continues.</p>
+    </div>
+  </section>
+
+  <section class="mysteries-section" aria-labelledby="mysteries-title">
+    <img class="mysteries-image" src="images/world-unsolved-mysteries.png" alt="">
+    <div class="mysteries-content">
+      <h2 id="mysteries-title">Unsolved Mysteries</h2>
+      <p>Every discovery within Ravenloft reveals another mystery. Ancient magic, forgotten histories, and secrets buried beneath generations of silence remind us that not everything has been revealed.</p>
+      <ul class="mysteries-questions">
+        <li>How much does Ravenloft truly remember?</li>
+        <li>What secrets remain hidden within her walls?</li>
+        <li>What lies beyond the boundaries of the known magical world?</li>
+        <li>How much of the past has yet to be uncovered?</li>
+        <li>What other forces are waiting to awaken?</li>
+      </ul>
+      <p>The answers may lie within forgotten pages, behind unopened doors, or in stories yet to be told.</p>
+      <p class="mysteries-saying">You may think you know Ravenloft, but her story is far from over.</p>
+      <div class="mysteries-actions">
+        <a class="button" href="book.html">Explore the Books</a>
+        <a class="button" href="preview.html">Read a Free Preview</a>
+      </div>
     </div>
   </section>
 
@@ -663,10 +1044,80 @@
 
 <footer class="site-footer"><div class="container">© 2026 K.G. Rhodes. Creator of the Ravenloft series.</div></footer>
 <script>
+  const secretsDetails = document.querySelector('.secrets-details');
+  document.querySelector('.secrets-close').addEventListener('click', function() {
+    secretsDetails.open = false;
+    secretsDetails.querySelector('summary').focus();
+  });
+
+  const winterCreekDetails = document.querySelector('.winter-creek-details');
+  document.querySelector('.winter-creek-close').addEventListener('click', function() {
+    winterCreekDetails.open = false;
+    winterCreekDetails.querySelector('summary').focus();
+  });
+
+  const mapLink = document.getElementById('view-winter-creek-map');
+  const mapDialog = document.querySelector('.map-dialog');
+  if (typeof mapDialog.showModal === 'function') {
+    const mapImage = mapDialog.querySelector('img');
+    const zoomOut = document.getElementById('map-zoom-out');
+    const zoomIn = document.getElementById('map-zoom-in');
+    const zoomLevel = document.getElementById('map-zoom-level');
+    let zoom = 100;
+
+    function updateMapZoom() {
+      const focused = document.activeElement;
+      mapImage.style.width = zoom + '%';
+      zoomLevel.textContent = zoom + '%';
+      zoomOut.disabled = zoom === 100;
+      zoomIn.disabled = zoom === 300;
+      if (zoomOut.disabled && focused === zoomOut) zoomIn.focus();
+      if (zoomIn.disabled && focused === zoomIn) zoomOut.focus();
+    }
+
+    mapLink.addEventListener('click', function(event) {
+      event.preventDefault();
+      zoom = 100;
+      updateMapZoom();
+      mapDialog.showModal();
+    });
+    mapDialog.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        mapDialog.close();
+      }
+    });
+    zoomOut.addEventListener('click', function() { zoom -= 50; updateMapZoom(); });
+    zoomIn.addEventListener('click', function() { zoom += 50; updateMapZoom(); });
+  }
+
+  document.querySelectorAll('.magic-toggle').forEach(function(button) {
+    button.addEventListener('click', function() {
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.magic-toggle').forEach(function(toggle) {
+        const panel = document.getElementById(toggle.getAttribute('aria-controls'));
+        const open = toggle === button && !expanded;
+        toggle.setAttribute('aria-expanded', String(open));
+        panel.setAttribute('aria-hidden', String(!open));
+        panel.classList.toggle('is-open', open);
+      });
+    });
+  });
+
+  document.querySelectorAll('.roles-close').forEach(function(close) {
+    close.addEventListener('click', function() {
+      const panel = close.closest('.magic-panel');
+      const button = document.querySelector('[aria-controls="' + panel.id + '"]');
+      button.click();
+      button.focus();
+    });
+  });
+
   // Jacob's Journal Modal
   document.addEventListener('DOMContentLoaded', function() {
     const journalModal = document.getElementById('journal-modal');
     const journalArtifact = document.querySelector('.journal-artifact');
+    const journalOpen = document.querySelector('.journal-open');
     const journalClose = document.querySelector('.journal-close');
     const journalOverlay = document.querySelector('.journal-overlay');
 
@@ -683,6 +1134,7 @@
     }
 
     journalArtifact.addEventListener('click', openJournal);
+    journalOpen.addEventListener('click', openJournal);
     journalClose.addEventListener('click', closeJournal);
     journalOverlay.addEventListener('click', closeJournal);
 
