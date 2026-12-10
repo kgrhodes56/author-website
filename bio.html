@@ -30,7 +30,8 @@
     }
     .author-hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, .85fr) minmax(280px, 1.2fr) minmax(0, 1fr);
+      width: min(1280px, 92%);
+      grid-template-columns: minmax(0, .894fr) minmax(280px, 1.006fr) minmax(0, 1.31fr);
       gap: clamp(20px, 3vw, 38px);
       align-items: center;
     }
@@ -73,9 +74,11 @@
       position: relative;
       isolation: isolate;
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: min(100%, 450px);
+      grid-template-columns: .666667fr .642241fr .681641fr;
       gap: clamp(8px, 1.2vw, 16px);
-      align-items: center;
+      align-items: start;
+      justify-self: center;
     }
     .author-hero-books::before {
       position: absolute;
@@ -88,17 +91,43 @@
     .author-hero-book {
       position: relative;
       z-index: 1;
-      width: min(100%, 153.33px);
+      display: block;
+      width: 100%;
       aspect-ratio: 2 / 3;
       justify-self: center;
       overflow: hidden;
-      transform: scale(1.15);
       box-shadow: 0 0 0 1px rgba(199,154,69,.72), 0 12px 18px rgba(0,0,0,.58);
     }
     .author-hero-book--rising {
-      width: min(100%, 148px);
       aspect-ratio: 447 / 696;
-      transform: scale(1.1);
+    }
+    .author-hero-book-entry {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+      text-align: center;
+    }
+    .author-hero-book--remembering {
+      aspect-ratio: 698 / 1024;
+    }
+    .author-hero-book:hover {
+      box-shadow: 0 0 0 2px var(--gold-light), 0 0 18px rgba(199,154,69,.4), 0 12px 18px rgba(0,0,0,.58);
+    }
+    .author-hero-book:focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: 3px;
+    }
+    .author-hero-book-status {
+      margin: 10px 0 0;
+      color: var(--gold-light);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      line-height: 1.3;
+      text-transform: uppercase;
     }
     .author-hero-book img {
       position: absolute;
@@ -294,24 +323,21 @@
       gap: 14px;
       margin-top: 28px;
     }
+    @media (min-width: 901px) {
+      .author-hero h1 { white-space: nowrap; }
+    }
     @media (max-width: 900px) {
       .author-hero-grid {
         grid-template-columns: minmax(180px, .8fr) minmax(0, 1.2fr);
         gap: 24px;
       }
       .author-hero-portrait {
-        grid-row: 1 / span 2;
+        grid-row: auto;
       }
       .author-hero-books {
-        grid-column: 2;
-        width: min(100%, 400px);
+        grid-column: 1 / -1;
+        width: min(100%, 500px);
         justify-self: center;
-      }
-      .author-hero-book {
-        width: min(100%, 136.67px);
-      }
-      .author-hero-book--rising {
-        width: min(100%, 131.6px);
       }
       .author-card-grid {
         grid-template-columns: 1fr;
@@ -335,14 +361,8 @@
       }
       .author-hero-books {
         grid-column: auto;
-        width: min(100%, 360px);
+        width: min(100%, 451px);
         justify-self: center;
-      }
-      .author-hero-book {
-        width: min(100%, 126.67px);
-      }
-      .author-hero-book--rising {
-        width: min(100%, 121.98px);
       }
       .author-intro { padding: 48px 0 30px; }
       .author-welcome,
@@ -385,11 +405,17 @@
           <p class="author-subtitle">Independent Author of Paranormal Fantasy &amp; Gothic Horror</p>
         </div>
         <div class="author-hero-books">
-          <div class="author-hero-book author-hero-book--calling">
+          <a class="author-hero-book author-hero-book--calling" href="book.html#book-one" aria-label="Discover Ravenloft: The Calling in the Library">
             <img src="images/Ravenloft The Calling book cover 1.png" alt="Ravenloft: The Calling by K. G. Rhodes book cover">
-          </div>
-          <div class="author-hero-book author-hero-book--rising">
+          </a>
+          <a class="author-hero-book author-hero-book--rising" href="book.html#book-two" aria-label="Discover Ravenloft: The Rising in the Library">
             <img src="images/The_Rising_Cover.jpg" alt="Ravenloft: The Rising by K. G. Rhodes book cover">
+          </a>
+          <div class="author-hero-book-entry">
+            <a class="author-hero-book author-hero-book--remembering" href="book.html#book-three" aria-label="Discover Ravenloft: The Remembering in the Library">
+              <img src="images/ravenloft-the-remembering-cover.webp" alt="Ravenloft: The Remembering by K. G. Rhodes book cover">
+            </a>
+            <p class="author-hero-book-status">Coming in 2027</p>
           </div>
         </div>
       </div>

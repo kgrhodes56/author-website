@@ -68,6 +68,7 @@
     .library-book-card.book-three-card .book-card-badge{z-index:1}
     .library-book-card.book-three-card .device-stack img{height:100%;object-fit:contain}
     .library-book-card.book-three-card .book-card-actions{grid-template-columns:1fr}
+    #book-one,#book-two{scroll-margin-top:84px}
     .library-book-card.book-one-card,.library-book-card.rising-card{background:linear-gradient(145deg,rgba(18,7,25,.94),rgba(8,7,10,.98));border:1px solid rgba(212,166,65,.5);box-shadow:0 22px 55px rgba(0,0,0,.28)}
     .library-book-card.book-one-card .book-card-cover,.library-book-card.rising-card .book-card-cover{background:radial-gradient(circle at center,rgba(136,82,179,.22),rgba(9,7,12,.12) 52%,rgba(9,7,12,0) 72%)}
     .library-book-card.book-one-card .device-stack{max-width:330px;height:420px}
@@ -199,7 +200,7 @@
 
   <section class="library-featured-books" aria-label="Featured Ravenloft books">
     <div class="library-featured-inner">
-      <article class="library-book-card book-one-card">
+      <article class="library-book-card book-one-card" id="book-one">
         <div class="book-card-cover book-one-visual">
           <span class="book-card-badge">Available Now</span>
           <div class="device-stack" aria-label="Ravenloft: The Calling in paperback, tablet, and phone formats">
@@ -228,7 +229,7 @@
         </div>
       </article>
 
-      <article class="library-book-card rising-card">
+      <article class="library-book-card rising-card" id="book-two">
         <div class="book-card-cover book-two-visual">
           <span class="book-card-badge">Available Now</span>
           <div class="device-stack" aria-label="Ravenloft: The Rising in paperback, tablet, and phone formats">
