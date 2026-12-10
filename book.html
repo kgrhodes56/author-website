@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>The Library | K.G. Rhodes</title>
   <link rel="icon" type="image/png" href="assets/images/ravenloft-emblem.png">
-  <meta name="description" content="Explore the Ravenloft series by K.G. Rhodes, including Ravenloft: The Calling and Ravenloft: The Rising.">
+  <meta name="description" content="Explore the Ravenloft series by K.G. Rhodes, including Ravenloft: The Calling, Ravenloft: The Rising, and Ravenloft: The Remembering.">
   <link rel="canonical" href="https://kgrhodesbooks.com/book">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ravenloft: The Calling | K.G. Rhodes">
@@ -64,6 +64,10 @@
     .library-book-card .book-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
     .library-book-card .button{display:inline-block;width:100%;text-align:center;box-sizing:border-box}
     .library-book-card .book-card-badge{position:absolute;top:18px;left:50%;transform:translateX(-50%);display:inline-block;padding:8px 14px;border:1px solid rgba(212,166,65,.7);background:linear-gradient(135deg,rgba(96,42,111,.9),rgba(27,11,32,.9));color:#f9d98c;text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:700;white-space:nowrap}
+    .library-book-card.book-three-card{grid-column:1/-1;justify-self:center;width:calc((100% - 28px)/2);scroll-margin-top:84px}
+    .library-book-card.book-three-card .book-card-badge{z-index:1}
+    .library-book-card.book-three-card .device-stack img{height:100%;object-fit:contain}
+    .library-book-card.book-three-card .book-card-actions{grid-template-columns:1fr}
     .library-book-card.book-one-card,.library-book-card.rising-card{background:linear-gradient(145deg,rgba(18,7,25,.94),rgba(8,7,10,.98));border:1px solid rgba(212,166,65,.5);box-shadow:0 22px 55px rgba(0,0,0,.28)}
     .library-book-card.book-one-card .book-card-cover,.library-book-card.rising-card .book-card-cover{background:radial-gradient(circle at center,rgba(136,82,179,.22),rgba(9,7,12,.12) 52%,rgba(9,7,12,0) 72%)}
     .library-book-card.book-one-card .device-stack{max-width:330px;height:420px}
@@ -86,6 +90,7 @@
     .library-book-card.book-one-card .book-card-formats ul{color:#f3ead7}
     @media (max-width:760px){
       .library-featured-books .library-featured-inner{grid-template-columns:1fr}
+      .library-book-card.book-three-card{grid-column:auto;width:100%}
       .library-book-card .book-card-actions{grid-template-columns:1fr}
       .library-book-card .book-card-cover img{height:360px}
     }
@@ -251,6 +256,28 @@
           <div class="book-card-actions">
             <a class="button" href="https://www.amazon.com/dp/B0HJT1V11W" target="_blank" rel="noopener noreferrer">Amazon</a>
             <a class="button secondary" href="https://www.barnesandnoble.com/w/ravenloft-koren-g-rhodes/1151347473?ean=9798240887123" target="_blank" rel="noopener noreferrer">Barnes &amp; Noble</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="library-book-card book-three-card" id="book-three">
+        <div class="book-card-cover">
+          <span class="book-card-badge">Coming in 2027</span>
+          <div class="device-stack">
+            <img src="images/remembering-device-mockup.webp" alt="Ravenloft: The Remembering displayed on three devices">
+          </div>
+        </div>
+        <div class="book-card-details">
+          <p class="book-card-number">Book Three</p>
+          <h2>Ravenloft: The Remembering</h2>
+          <p class="book-card-summary"><em>What was broken will ask to be remembered.</em></p>
+          <p class="book-card-summary">The magic is failing, the past is unraveling, and Winter Creek is no longer the safe haven it once was.</p>
+          <p class="book-card-summary">When Silas Zimmerman strips the Hawthornes of their magic, the bonds that have kept them together are tested as never before. Forgotten bloodlines, erased names, and long-buried secrets begin to surface, demanding to be remembered.</p>
+          <p class="book-card-summary">Symphony, Ezra, and Astrid must confront the cost of what was done and what it will take to set it right.</p>
+          <p class="book-card-summary">Because some memories are more than history. They are the key to survival.</p>
+          <p class="book-card-summary"><em>Some truths were never lost, only waiting to be remembered.</em></p>
+          <div class="book-card-actions">
+            <a class="button" href="index.html#sib-form-container">Join the Ravenloft Circle</a>
           </div>
         </div>
       </article>

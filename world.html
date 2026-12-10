@@ -40,11 +40,17 @@
     .world-page .winter-creek-actions .button:focus-visible,.world-page .secrets-actions .button:focus-visible,.world-page .map-dialog button:focus-visible,.world-page .map-scroll:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
     .world-page .winter-creek-details summary,.world-page .secrets-details summary{list-style:none}
     .world-page .winter-creek-details summary::-webkit-details-marker,.world-page .secrets-details summary::-webkit-details-marker{display:none}
-    .world-page .winter-creek-details .roles-list,.world-page .secrets-details .roles-list{text-align:left}
-    .world-page .winter-creek-details .roles-entry h4{color:#efc86c;font-size:1.3rem}
+    .world-page .winter-creek-details .roles-list,.world-page .phoenix-nest .roles-list,.world-page .secrets-details .roles-list{text-align:left}
+    .world-page .winter-creek-details .roles-entry h4,.world-page .phoenix-nest .roles-entry h4{color:#efc86c;font-size:1.3rem}
     .world-page .secrets-details .roles-entry h3{margin:0;color:#efc86c;font-size:1.3rem;text-align:left}
-    .world-page .winter-creek-details .roles-entry p,.world-page .secrets-details .roles-entry p{color:#e8dfcf;line-height:1.7}
+    .world-page .winter-creek-details .roles-entry p,.world-page .phoenix-nest .roles-entry p,.world-page .secrets-details .roles-entry p{color:#e8dfcf;line-height:1.7}
     .world-page .winter-creek-details .roles-entry .roles-saying,.world-page .secrets-details .roles-entry .roles-saying{color:#f0ca73}
+    .world-page .phoenix-nest-image{display:block;width:100%;height:auto;margin-top:18px;border:1px solid rgba(207,161,64,.6)}
+    .world-page .phoenix-nest .roles-entry .phoenix-nest-subtitle{color:#f0ca73;font-style:italic}
+    .world-page .phoenix-nest-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .world-page .phoenix-nest-actions .button{margin-top:22px;font:inherit}
+    .world-page .phoenix-nest-actions .button:focus-visible{outline:2px solid #f0ca73;outline-offset:3px}
+    .world-page #phoenix-nest{scroll-margin-top:84px}
     .world-page .map-dialog{width:min(1200px,94vw);max-width:94vw;max-height:90vh;padding:0;border:1px solid rgba(207,161,64,.7);background:#18090d;color:#e8dfcf;box-sizing:border-box}
     .world-page .map-dialog::backdrop{background:rgba(0,0,0,.88)}
     .world-page .map-toolbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;padding:12px}
@@ -101,7 +107,7 @@
   .world-page .shadows-heading h2{margin:8px 0 14px;color:#f0ca73;font-size:clamp(2.3rem,5vw,4rem)}
   .world-page .shadows-intro p{margin:0 0 1em;color:#e8dccb;font-size:1.08rem;line-height:1.75}
   .world-page .shadows-intro p:last-child{margin:0;color:#f0ca73}
-  .world-page .shadows-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .world-page .shadows-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
   .world-page .shadow-card{position:relative;min-width:0;padding:20px;overflow:hidden;border:1px solid rgba(164,52,66,.7);background:linear-gradient(145deg,rgba(42,7,13,.96),rgba(5,5,5,.98));box-shadow:0 20px 45px rgba(0,0,0,.35);transition:border-color .25s ease,box-shadow .25s ease}
   .world-page .shadow-card:hover{border-color:rgba(237,203,123,.8);box-shadow:0 20px 45px rgba(0,0,0,.35),0 0 22px rgba(207,161,64,.22)}
   .world-page .shadow-card::after{content:"";position:absolute;right:-55px;bottom:-75px;width:180px;height:180px;border:1px solid rgba(212,166,65,.16);border-radius:50%}
@@ -113,6 +119,7 @@
   .world-page .shadow-card .shadow-description p+p{margin-top:14px}
   .world-page .shadow-card .shadow-description .shadow-saying{color:#f0ca73;font-style:italic}
   .world-page .shadows-future{margin:28px 0 0;text-align:center;color:#bcae9a;font-style:italic}
+  @media(max-width:1100px){.world-page .shadows-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:760px){.world-page .shadows-section{padding:56px 18px}.world-page .shadows-grid{grid-template-columns:1fr}}
   @media(prefers-reduced-motion:reduce){.world-page .shadow-card{transition:none}}
   .world-page .shadow-image{width:100%;aspect-ratio:3/4;margin:0 0 24px;background:#020202}
@@ -784,6 +791,10 @@
                 <p class="roles-saying">Not every remedy comes in a bottle, and not every secret belongs on a shelf.</p>
               </section>
               <section class="roles-entry">
+                <h4>The Phoenix Nest</h4>
+                <p><a class="button secondary" href="#phoenix-nest">Explore The Phoenix Nest</a></p>
+              </section>
+              <section class="roles-entry">
                 <h4>The Lighthouse</h4>
                 <p>Rising from a secluded island beyond Winter Creek Harbor, the lighthouse stands as a familiar landmark against the coastal mist. Its white stone tower and dark lantern room overlook the restless sea, casting a steady beam across the waves.</p>
                 <p>For generations, its light has guided those navigating the waters. Yet there may be more to this solitary beacon than the townspeople realize.</p>
@@ -806,6 +817,24 @@
           </div>
         </details>
       </div>
+      <section class="roles-content phoenix-nest" id="phoenix-nest" aria-labelledby="phoenix-nest-title">
+        <div class="roles-list">
+          <div class="roles-entry">
+            <h4 id="phoenix-nest-title">The Phoenix Nest</h4>
+            <p class="phoenix-nest-subtitle">Books, Coffee &amp; Forgotten Stories</p>
+            <img class="phoenix-nest-image" src="images/the-phoenix-nest.png" alt="The Phoenix Nest bookstore and café on Winter Creek's harbor boardwalk">
+            <p>Nestled along Winter Creek's boardwalk between the bakery and Astrid's apothecary, The Phoenix Nest occupies a beautifully restored historic brick building overlooking the harbor.</p>
+            <p>Owned by Phoenix Marrowwin, the bookstore welcomes visitors with gold lettering, hanging baskets of purple petunias, trailing ivy, and delicate white blossoms.</p>
+            <p>Inside, towering wooden bookshelves, rolling ladders, exposed beams, and worn wooden floors preserve the building's historic charm. Comfortable chairs surround a stone fireplace, while a cozy café offers coffee, pastries, and a place to enjoy a good book.</p>
+            <p>But in Winter Creek, even the most welcoming places may hold secrets waiting to be discovered.</p>
+            <p><strong>First Appearance:</strong> Ravenloft: The Remembering | Book Three | Coming in 2027</p>
+            <div class="phoenix-nest-actions">
+              <a class="button secondary" href="index.html#phoenix-profile">Meet Phoenix</a>
+              <a class="button" href="book.html#book-three">Discover Book Three</a>
+            </div>
+          </div>
+        </div>
+      </section>
       <dialog class="map-dialog" aria-labelledby="map-dialog-title">
         <div class="map-toolbar">
           <span id="map-dialog-title">Winter Creek Map</span>
@@ -908,7 +937,7 @@
           <p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p>
           <h3>Jacob Tully</h3>
           <p class="shadow-subtitle">The Dark Witch</p>
-          <p class="shadow-appearance">Appears in: The Calling &amp; The Rising</p>
+          <p class="shadow-appearance">Appears in: The Calling, The Rising &amp; The Remembering</p>
           <div class="shadow-description">
             <p>Driven by ambition and an insatiable thirst for power, Jacob Tully embraces the darker paths of magic. His knowledge of ancient forces makes him a dangerous adversary, while his connection to Ravenloft's past makes his intentions all the more unsettling.</p>
             <p>For Jacob, magic is not an inheritance to protect. It is a power to possess.</p>
@@ -937,6 +966,19 @@
             <p>Existing between shadows and moments, the Architect is a mysterious entity woven from stolen power and broken purpose. Calculating and manipulative, he threatens more than the ancient magic of Ravenloft.</p>
             <p>His intentions remain concealed beneath layers of deception, leaving those who encounter him questioning the very nature of what they believe to be true.</p>
             <p class="shadow-saying">The most dangerous lies are those that make us question the truth we once trusted.</p>
+          </div>
+        </article>
+        <article class="shadow-card">
+          <div class="shadow-image"><img src="images/Silas Zimmerman.png" alt="Silas Zimmerman, the Forgotten Founder."></div>
+          <p class="shadow-symbol" aria-hidden="true">✦ ◇ ✦</p>
+          <h3>Silas Zimmerman</h3>
+          <p class="shadow-subtitle">The Forgotten Founder</p>
+          <p class="shadow-appearance">Introduced in: The Remembering | Coming in 2027</p>
+          <div class="shadow-description">
+            <p>Once a founding leader of Winter Creek, Silas Zimmerman helped establish the settlement in 1750. He built its first homes, established its laws, and guided its earliest families.</p>
+            <p>But the man who once helped build Winter Creek has become something far darker. His name was erased from its history, his legacy buried beneath centuries of silence.</p>
+            <p>Now, as forgotten truths begin to surface, a darkness long believed contained threatens to return.</p>
+            <p class="shadow-saying">"Every door remembers being opened."</p>
           </div>
         </article>
       </div>

@@ -64,6 +64,18 @@
     .home-repair .repair-hero .repair-actions .repair-button{padding:12px 14px;font-size:.82rem;text-align:center}
     .home-repair .repair-hero .repair-actions .repair-button:focus-visible{outline:2px solid #edcb7b;outline-offset:3px}
 
+    .home-repair .upcoming-release{width:min(1360px,94%);margin:28px auto;display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,4vw,48px);border:1px solid rgba(199,154,69,.65);background:radial-gradient(circle at 20% 50%,rgba(118,69,154,.25),transparent 40%),linear-gradient(135deg,#300a15,#090608);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+    .home-repair .upcoming-release img{width:100%;max-width:380px;height:auto;margin:auto}
+    .home-repair .upcoming-release h2{margin:0 0 12px;color:#edcb7b;font-family:"Cormorant Garamond",Garamond,serif;font-size:clamp(2rem,4vw,3.4rem);line-height:1.1}
+    .home-repair .upcoming-release h3{margin:0 0 8px;color:#f2eadc;font-size:clamp(1.5rem,2.5vw,2.2rem);line-height:1.2}
+    .home-repair .upcoming-release p{margin:0 0 14px;line-height:1.7}
+    .home-repair .upcoming-release .upcoming-subtitle{color:#edcb7b;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+    .home-repair .upcoming-release .upcoming-tagline{color:#edcb7b;font-style:italic}
+    .home-repair .upcoming-release .repair-actions{margin-top:22px}
+    .home-repair .upcoming-release .repair-button{text-align:center}
+    .home-repair .upcoming-release .repair-button:focus-visible{outline:2px solid #edcb7b;outline-offset:3px}
+    @media(max-width:760px){.home-repair .upcoming-release{grid-template-columns:1fr;text-align:center}.home-repair .upcoming-release img{max-width:300px}.home-repair .upcoming-release .repair-actions{justify-content:center}}
+
     .home-repair .event-banner{width:min(1360px,94%);margin:28px auto;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) minmax(0,175px);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(20px,3vw,36px);border:1px solid rgba(199,154,69,.75);background:linear-gradient(135deg,#4b0d1a,#21080e 58%,#100709);box-shadow:0 16px 40px rgba(0,0,0,.4)}
     .home-repair .event-banner img{display:block;width:100%;height:auto;border:1px solid rgba(199,154,69,.6)}
     .home-repair .event-banner-copy{color:#f2eadc;line-height:1.55}
@@ -103,11 +115,16 @@
 
     .home-repair .character-section{background:linear-gradient(180deg,#100509,#050505);border-color:rgba(199,154,69,.45)}
     .home-repair #characters,.home-repair #sib-form-container{scroll-margin-top:84px}
+    .home-repair #phoenix-profile{scroll-margin-top:84px}
     .home-repair .character-subtitle{font-style:italic}
     .home-repair .family-collection{max-width:1450px;margin:0 auto 54px}
     .home-repair .family-collection:last-child{margin-bottom:0}
     .home-repair .family-collection h3{margin:0 0 24px;color:#edcb7b;text-align:center;font-size:clamp(1.8rem,3vw,2.4rem)}
     .home-repair .family-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+    .home-repair .magic-kinship-grid{grid-template-columns:repeat(8,minmax(0,1fr));grid-auto-rows:1fr}
+    .home-repair .magic-kinship-grid .family-card{grid-column:span 2}
+    .home-repair .magic-kinship-grid .family-card:first-child{grid-column:2/span 2}
+    .home-repair .magic-kinship-grid .family-card:nth-child(4){grid-column:3/span 2}
     .home-repair .family-card{display:flex;flex-direction:column;min-width:0;padding:16px;border:1px solid rgba(207,161,64,.48);background:linear-gradient(145deg,rgba(56,9,17,.92),rgba(7,7,7,.98));text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.28)}
     .home-repair .family-image{width:100%;aspect-ratio:2/3;background:#050505}
     .home-repair .family-image img{display:block;width:100%;height:100%;object-fit:contain}
@@ -122,8 +139,8 @@
     .home-repair .family-panel h4{margin:0 0 24px;color:#edcb7b;text-align:center;font-size:1.8rem}
     .home-repair .family-panel .family-saying{color:#edcb7b;font-style:italic}
     .home-repair .family-close{display:block;width:fit-content;margin:0 auto;font:inherit;cursor:pointer}
-    @media(max-width:1100px){.home-repair .family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:650px){.home-repair .family-grid{grid-template-columns:1fr}}
+    @media(max-width:1100px){.home-repair .family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-repair .magic-kinship-grid .family-card,.home-repair .magic-kinship-grid .family-card:first-child,.home-repair .magic-kinship-grid .family-card:nth-child(4){grid-column:auto}.home-repair .magic-kinship-grid .family-card:last-child{grid-column:1/-1;justify-self:center;width:calc((100% - 24px)/2)}}
+    @media(max-width:650px){.home-repair .family-grid{grid-template-columns:1fr}.home-repair .magic-kinship-grid .family-card:last-child{grid-column:auto;justify-self:stretch;width:auto}}
     @media(prefers-reduced-motion:reduce){.home-repair .family-panel,.home-repair .family-panel.is-open{transition:none}}
 
     .home-repair .repair-side{width:min(390px,100%);padding:22px;border:1px solid rgba(199,154,69,.65);background:rgba(3,3,3,.88);box-shadow:0 20px 55px rgba(0,0,0,.7)}
@@ -156,7 +173,7 @@ border-top:2px solid rgba(199,154,69,.65);
 
 .home-repair .repair-footer h2{
 font-family:"Cormorant Garamond",serif;
-font-size:3rem;
+font-size:clamp(2rem,10vw,3rem);
 color:#edcb7b;
 margin:0 0 18px;
 letter-spacing:.08em;
@@ -172,7 +189,8 @@ margin-bottom:42px;
 .home-repair .footer-links{
 display:flex;
 justify-content:center;
-gap:90px;
+flex-wrap:wrap;
+gap:clamp(16px,6vw,90px);
 margin:40px 0;
 }
 
@@ -207,7 +225,7 @@ font-size:.95rem;
 color:#9b9488;
 }
 
-    @media(max-width:1200px){
+    @media(max-width:1380px){
       .home-repair .repair-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 5%;background:#050505;border-bottom:1px solid rgba(199,154,69,.55)}
       .home-repair .repair-links.open{display:flex;max-height:calc(100vh - 72px);overflow-y:auto}.home-repair .repair-menu{display:block}
       .home-repair .repair-links a{padding:12px 0}
@@ -480,6 +498,22 @@ color:#9b9488;
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <section class="upcoming-release" aria-labelledby="upcoming-release-title">
+    <img src="images/remembering-device-mockup.webp" alt="Ravenloft: The Remembering displayed on three devices">
+    <div>
+      <h2 id="upcoming-release-title">The Ravenloft Saga Continues</h2>
+      <h3>Ravenloft: The Remembering</h3>
+      <p class="upcoming-subtitle">Book Three | Coming in 2027</p>
+      <p class="upcoming-tagline">What was broken will ask to be remembered.</p>
+      <p>Magic is failing. Forgotten histories are awakening. And the secrets buried within Ravenloft are no longer willing to remain silent.</p>
+      <p>Return to Winter Creek in 2027 for the next chapter of the Ravenloft saga.</p>
+      <div class="repair-actions">
+        <a class="repair-button" href="book.html#book-three">Discover Book Three</a>
+        <a class="repair-button alt" href="#sib-form-container">Join the Ravenloft Circle</a>
+      </div>
     </div>
   </section>
 
@@ -861,7 +895,7 @@ color:#9b9488;
 
   <section class="family-collection" aria-labelledby="magic-kinship-title">
     <h3 id="magic-kinship-title">Magic &amp; Kinship</h3>
-    <div class="family-grid">
+    <div class="family-grid magic-kinship-grid">
       <article class="family-card">
         <div class="family-image"><img src="images/manor-marisol.png" alt="Marisol"></div>
         <h4>Marisol</h4><p>The Coven Elder</p>
@@ -881,6 +915,11 @@ color:#9b9488;
         <div class="family-image"><img src="images/manor-nxysara.png" alt="Nxysara"></div>
         <h4>Nxysara</h4><p>The Ancient Familiar</p>
         <button class="button family-toggle" type="button" aria-label="Discover Nxysara's story" aria-expanded="false" aria-controls="family-nxysara">Discover Their Story</button>
+      </article>
+      <article class="family-card" id="phoenix-profile">
+        <div class="family-image"><img src="images/phoenix-keeper-of-time.webp" alt="Phoenix"></div>
+        <h4>Phoenix</h4><p>The Keeper of Time</p>
+        <button class="button family-toggle" type="button" aria-label="Discover Phoenix's story" aria-expanded="false" aria-controls="family-phoenix">Discover Their Story</button>
       </article>
     </div>
     <div class="family-panel" id="family-marisol" role="region" aria-labelledby="family-marisol-title" aria-hidden="true"><div><div class="family-panel-content">
@@ -920,6 +959,16 @@ color:#9b9488;
       <p class="family-saying">The house remembers. So does she.</p>
       <button class="button family-close" type="button">Close</button>
     </div></div></div>
+    <div class="family-panel" id="family-phoenix" role="region" aria-labelledby="family-phoenix-title" aria-hidden="true"><div><div class="family-panel-content">
+      <h4 id="family-phoenix-title">Phoenix</h4>
+      <p><em>The Keeper of Time</em></p>
+      <p>Phoenix is the Keeper of Time and the owner of The Phoenix Nest, a mysterious bookstore nestled within Winter Creek. With her striking blonde hair, vivid blue streaks, emerald-green eyes, and unmistakable mystical style, she carries a gift unlike any other.</p>
+      <p>As the Keeper of Time, Phoenix safeguards history, forgotten memories, and ancient knowledge. She cannot change the past or manipulate time. Her purpose is to preserve what must never be forgotten.</p>
+      <p>Surrounded by rare books, ancient texts, and mysterious curiosities, Phoenix holds knowledge that may prove essential as Ravenloft confronts its next great challenge.</p>
+      <p><strong>First Appearance:</strong> Ravenloft: The Remembering, Book Three, Coming in 2027.</p>
+      <p class="family-saying">"She doesn't change the past. She safeguards what time refuses to forget."</p>
+      <button class="button family-close" type="button">Close</button>
+    </div></div></div>
   </section>
 </section>
 <script>
@@ -945,6 +994,25 @@ color:#9b9488;
       button.focus();
     });
   });
+  function openPhoenixProfile() {
+    if (window.location.hash === '#phoenix-profile') {
+      const button = document.querySelector('[aria-controls="family-phoenix"]');
+      if (button.getAttribute('aria-expanded') !== 'true') button.click();
+    }
+  }
+  window.addEventListener('hashchange', openPhoenixProfile);
+  window.addEventListener('load', function() {
+    const hash = window.location.hash;
+    if (hash === '#phoenix-profile' || hash === '#sib-form-container') {
+      // Reposition after the browser's initial fragment scroll and page layout.
+      requestAnimationFrame(function() {
+        requestAnimationFrame(function() {
+          if (window.location.hash === hash) document.getElementById(hash.slice(1)).scrollIntoView({behavior:'instant', block:'start'});
+        });
+      });
+    }
+  });
+  openPhoenixProfile();
 </script>
   
   <section class="manor-secrets" aria-labelledby="manor-secrets-title">
